@@ -1,0 +1,3088 @@
+[
+  {
+    "File": "invoice-01-classic.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Parker Facilities LLP",
+      "SupplierVatNumber": "GB775758867",
+      "InvoiceNumber": "AVY6084",
+      "InvoiceDate": "2026-07-01",
+      "DueDate": "2026-07-15",
+      "PurchaseOrderNumber": "PO421770",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 7,
+          "UnitPrice": 17.16,
+          "VatRate": 20,
+          "NetAmount": 120.12
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 2825,
+          "UnitPrice": 0.2403,
+          "VatRate": 5,
+          "NetAmount": 678.85
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 14,
+          "UnitPrice": 36.5,
+          "VatRate": 20,
+          "NetAmount": 511.0
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 10,
+          "UnitPrice": 65.12,
+          "VatRate": 20,
+          "NetAmount": 651.2
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 20,
+          "UnitPrice": 66.39,
+          "VatRate": 20,
+          "NetAmount": 1327.8
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 2,
+          "UnitPrice": 109.64,
+          "VatRate": 0,
+          "NetAmount": 219.28
+        }
+      ],
+      "NetTotal": 3508.25,
+      "VatTotal": 555.96,
+      "GrossTotal": 4064.21,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Footer states this is a synthetic sample invoice generated for a software demonstration.",
+        "Invoice contains mixed VAT rates (20%, 5% and 0%) and two separate \u0027Hourly IT support\u0027 lines at different rates.",
+        "Payment by BACS: sort code 79-51-89, account 66232980."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3643,
+    "OutputTokens": 1080
+  },
+  {
+    "File": "invoice-02-modern.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Crona Trading Limited",
+      "SupplierVatNumber": "GB215914935",
+      "InvoiceNumber": "CUL2856",
+      "InvoiceDate": "2026-02-06",
+      "DueDate": "2026-03-23",
+      "PurchaseOrderNumber": "PO339157",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Postage and packing",
+          "Quantity": 14,
+          "UnitPrice": 10.07,
+          "VatRate": 0,
+          "NetAmount": 140.98
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 15,
+          "UnitPrice": 12.26,
+          "VatRate": 20,
+          "NetAmount": 183.9
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 21,
+          "UnitPrice": 10.38,
+          "VatRate": 20,
+          "NetAmount": 217.98
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 7,
+          "UnitPrice": 44.46,
+          "VatRate": 0,
+          "NetAmount": 311.22
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 14,
+          "UnitPrice": 9.89,
+          "VatRate": 0,
+          "NetAmount": 138.46
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 7,
+          "UnitPrice": 32.34,
+          "VatRate": 20,
+          "NetAmount": 226.38
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 14,
+          "UnitPrice": 31.65,
+          "VatRate": 20,
+          "NetAmount": 443.1
+        }
+      ],
+      "NetTotal": 1662.02,
+      "VatTotal": 214.27,
+      "GrossTotal": 1876.29,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.98,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Payment by BACS: sort code 36-51-51, account 37173558.",
+        "The footer states that this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3621,
+    "OutputTokens": 944
+  },
+  {
+    "File": "invoice-03-minimal.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Effertz Services Ltd",
+      "SupplierVatNumber": "GB935425265",
+      "InvoiceNumber": "INV-96036",
+      "InvoiceDate": "2026-07-22",
+      "DueDate": "2026-08-05",
+      "PurchaseOrderNumber": "PO899506",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 3,
+          "UnitPrice": 126.99,
+          "VatRate": 20,
+          "NetAmount": 380.97
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 3,
+          "UnitPrice": 80.88,
+          "VatRate": 20,
+          "NetAmount": 242.64
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 2,
+          "UnitPrice": 221.63,
+          "VatRate": 0,
+          "NetAmount": 443.26
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 20,
+          "UnitPrice": 36.15,
+          "VatRate": 20,
+          "NetAmount": 723.0
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 2,
+          "UnitPrice": 182.88,
+          "VatRate": 0,
+          "NetAmount": 365.76
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 3,
+          "UnitPrice": 186.26,
+          "VatRate": 20,
+          "NetAmount": 558.78
+        }
+      ],
+      "NetTotal": 2714.41,
+      "VatTotal": 381.08,
+      "GrossTotal": 3095.49,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Training course lines are charged at 0% VAT.",
+        "Payment by BACS; the bank details are printed on the invoice.",
+        "The footer marks this as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3631,
+    "OutputTokens": 902
+  },
+  {
+    "File": "invoice-04-letterhead.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Spencer Services Limited",
+      "SupplierVatNumber": "GB274304064",
+      "InvoiceNumber": "SI/26/7450",
+      "InvoiceDate": "2026-11-15",
+      "DueDate": "2026-12-15",
+      "PurchaseOrderNumber": "PO834075",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 3,
+          "UnitPrice": 26.51,
+          "VatRate": 20,
+          "NetAmount": 79.53
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 3,
+          "UnitPrice": 13.53,
+          "VatRate": 20,
+          "NetAmount": 40.59
+        }
+      ],
+      "NetTotal": 120.12,
+      "VatTotal": 24.02,
+      "GrossTotal": 144.14,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3536,
+    "OutputTokens": 496
+  },
+  {
+    "File": "invoice-05-compact.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Toy Facilities LLP",
+      "SupplierVatNumber": "GB666751520",
+      "InvoiceNumber": "RYG5395",
+      "InvoiceDate": "2026-06-28",
+      "DueDate": "2026-08-12",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 9,
+          "UnitPrice": 21.03,
+          "VatRate": 20,
+          "NetAmount": 189.27
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 8,
+          "UnitPrice": 46.33,
+          "VatRate": 20,
+          "NetAmount": 370.64
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 14,
+          "UnitPrice": 7.1,
+          "VatRate": 20,
+          "NetAmount": 99.4
+        }
+      ],
+      "NetTotal": 659.31,
+      "VatTotal": 131.86,
+      "GrossTotal": 791.17,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.96,
+        "DueDate": 0.96,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Dates are printed in the two-digit-year format dd.mm.yy (28.06.26 and 12.08.26).",
+        "Footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3555,
+    "OutputTokens": 703
+  },
+  {
+    "File": "invoice-06-classic-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Satterfield Services Ltd",
+      "SupplierVatNumber": "GB875993351",
+      "InvoiceNumber": "INV-21208",
+      "InvoiceDate": "2026-07-11",
+      "DueDate": "2026-08-25",
+      "PurchaseOrderNumber": "PO907711",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 3,
+          "UnitPrice": 217.9,
+          "VatRate": 20,
+          "NetAmount": 653.7
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 1,
+          "UnitPrice": 77.64,
+          "VatRate": 20,
+          "NetAmount": 77.64
+        }
+      ],
+      "NetTotal": 731.34,
+      "VatTotal": 146.27,
+      "GrossTotal": 877.61,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.96,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.96,
+        "Totals": 0.97,
+        "Lines": 0.96
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "The document is marked as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 477
+  },
+  {
+    "File": "invoice-07-modern-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Bartoletti Trading Limited",
+      "SupplierVatNumber": "GB883433127",
+      "InvoiceNumber": "SI/26/7976",
+      "InvoiceDate": "2026-11-18",
+      "DueDate": "2026-12-02",
+      "PurchaseOrderNumber": "PO866580",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 158.32,
+          "VatRate": 5,
+          "NetAmount": 158.32
+        }
+      ],
+      "NetTotal": 158.32,
+      "VatTotal": 7.92,
+      "GrossTotal": 166.24,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "5% reduced VAT rate applied to children\u0027s car seat.",
+        "Footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 454
+  },
+  {
+    "File": "invoice-08-minimal.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Raynor Facilities LLP",
+      "SupplierVatNumber": "GB148385411",
+      "InvoiceNumber": "INV-11463",
+      "InvoiceDate": "2026-02-24",
+      "DueDate": null,
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 2,
+          "UnitPrice": 104.14,
+          "VatRate": 20,
+          "NetAmount": 208.28
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 101.25,
+          "VatRate": 5,
+          "NetAmount": 303.75
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 2,
+          "UnitPrice": 95.48,
+          "VatRate": 20,
+          "NetAmount": 190.96
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 1,
+          "UnitPrice": 11.5,
+          "VatRate": 0,
+          "NetAmount": 11.5
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 7,
+          "UnitPrice": 10.9,
+          "VatRate": 0,
+          "NetAmount": 76.3
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 22,
+          "UnitPrice": 15.26,
+          "VatRate": 20,
+          "NetAmount": 335.72
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 4,
+          "UnitPrice": 86.58,
+          "VatRate": 20,
+          "NetAmount": 346.32
+        }
+      ],
+      "NetTotal": 1472.83,
+      "VatTotal": 231.45,
+      "GrossTotal": 1704.28,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.9,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.97,
+        "Lines": 0.96
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No due date or purchase order number is shown on the invoice.",
+        "Payment by BACS: sort code 22-95-55, account 58723099.",
+        "The footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3647,
+    "OutputTokens": 1134
+  },
+  {
+    "File": "invoice-09-letterhead.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "NeedsReview",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Douglas Office LLP",
+      "SupplierVatNumber": null,
+      "InvoiceNumber": "INV-37724",
+      "InvoiceDate": "2026-08-16",
+      "DueDate": "2026-09-30",
+      "PurchaseOrderNumber": "PO782595",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 1722,
+          "UnitPrice": 0.2728,
+          "VatRate": 5,
+          "NetAmount": 469.76
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 14,
+          "UnitPrice": 21.32,
+          "VatRate": 20,
+          "NetAmount": 298.48
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 114.88,
+          "VatRate": 5,
+          "NetAmount": 114.88
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 1,
+          "UnitPrice": 151.03,
+          "VatRate": 0,
+          "NetAmount": 151.03
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 2,
+          "UnitPrice": 88.56,
+          "VatRate": 5,
+          "NetAmount": 177.12
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 2,
+          "UnitPrice": 71.28,
+          "VatRate": 20,
+          "NetAmount": 142.56
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 19,
+          "UnitPrice": 24.61,
+          "VatRate": 20,
+          "NetAmount": 467.59
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 1,
+          "UnitPrice": 87.49,
+          "VatRate": 20,
+          "NetAmount": 87.49
+        }
+      ],
+      "NetTotal": 1908.91,
+      "VatTotal": 237.31,
+      "GrossTotal": 2146.22,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [
+        "The supplier\u0027s VAT registration number is not printed, although the document is headed \u0027TAX INVOICE\u0027 and charges VAT. The VAT may not be reclaimable without a valid VAT number."
+      ],
+      "Notes": [
+        "Currency inferred as GBP from the \u00A3 symbols.",
+        "The invoice contains mixed VAT rates (0%, 5% and 20%)."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3668,
+    "OutputTokens": 1274
+  },
+  {
+    "File": "invoice-10-compact-multipage.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Herman Supplies Limited",
+      "SupplierVatNumber": "GB570536612",
+      "InvoiceNumber": "INV-82038",
+      "InvoiceDate": "2026-06-09",
+      "DueDate": "2026-07-24",
+      "PurchaseOrderNumber": "PO754689",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 3,
+          "UnitPrice": 187.89,
+          "VatRate": 0,
+          "NetAmount": 563.67
+        },
+        {
+          "Description": "Catering: working lunch per head",
+          "Quantity": 20,
+          "UnitPrice": 12.64,
+          "VatRate": 20,
+          "NetAmount": 252.8
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 3,
+          "UnitPrice": 213.28,
+          "VatRate": 20,
+          "NetAmount": 639.84
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 2,
+          "UnitPrice": 213.49,
+          "VatRate": 0,
+          "NetAmount": 426.98
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 6,
+          "UnitPrice": 20.21,
+          "VatRate": 20,
+          "NetAmount": 121.26
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 19,
+          "UnitPrice": 6.79,
+          "VatRate": 20,
+          "NetAmount": 129.01
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 13,
+          "UnitPrice": 9.49,
+          "VatRate": 20,
+          "NetAmount": 123.37
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 15,
+          "UnitPrice": 13.97,
+          "VatRate": 20,
+          "NetAmount": 209.55
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 3,
+          "UnitPrice": 160.57,
+          "VatRate": 20,
+          "NetAmount": 481.71
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 1,
+          "UnitPrice": 58.3,
+          "VatRate": 20,
+          "NetAmount": 58.3
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 3,
+          "UnitPrice": 125.11,
+          "VatRate": 0,
+          "NetAmount": 375.33
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 105.52,
+          "VatRate": 20,
+          "NetAmount": 211.04
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 3,
+          "UnitPrice": 126.94,
+          "VatRate": 0,
+          "NetAmount": 380.82
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 3,
+          "UnitPrice": 19.89,
+          "VatRate": 20,
+          "NetAmount": 59.67
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 6,
+          "UnitPrice": 19.3,
+          "VatRate": 20,
+          "NetAmount": 115.8
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 15,
+          "UnitPrice": 6.56,
+          "VatRate": 20,
+          "NetAmount": 98.4
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 24,
+          "UnitPrice": 28.39,
+          "VatRate": 0,
+          "NetAmount": 681.36
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 339.67,
+          "VatRate": 20,
+          "NetAmount": 339.67
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 16,
+          "UnitPrice": 20.2,
+          "VatRate": 20,
+          "NetAmount": 323.2
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 20,
+          "UnitPrice": 44.8,
+          "VatRate": 0,
+          "NetAmount": 896
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 2,
+          "UnitPrice": 106.49,
+          "VatRate": 20,
+          "NetAmount": 212.98
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 22,
+          "UnitPrice": 27.96,
+          "VatRate": 20,
+          "NetAmount": 615.12
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 10,
+          "UnitPrice": 19.5,
+          "VatRate": 20,
+          "NetAmount": 195
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 21,
+          "UnitPrice": 64.95,
+          "VatRate": 20,
+          "NetAmount": 1363.95
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 138.35,
+          "VatRate": 5,
+          "NetAmount": 415.05
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 11,
+          "UnitPrice": 51.72,
+          "VatRate": 20,
+          "NetAmount": 568.92
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 21,
+          "UnitPrice": 23.73,
+          "VatRate": 20,
+          "NetAmount": 498.33
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 23,
+          "UnitPrice": 7.33,
+          "VatRate": 20,
+          "NetAmount": 168.59
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 1,
+          "UnitPrice": 47.44,
+          "VatRate": 0,
+          "NetAmount": 47.44
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 242.72,
+          "VatRate": 20,
+          "NetAmount": 728.16
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 18,
+          "UnitPrice": 81.26,
+          "VatRate": 20,
+          "NetAmount": 1462.68
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 2,
+          "UnitPrice": 75.61,
+          "VatRate": 20,
+          "NetAmount": 151.22
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 64.08,
+          "VatRate": 20,
+          "NetAmount": 192.24
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 1,
+          "UnitPrice": 87.92,
+          "VatRate": 20,
+          "NetAmount": 87.92
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 91.77,
+          "VatRate": 20,
+          "NetAmount": 275.31
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 10,
+          "UnitPrice": 84.54,
+          "VatRate": 20,
+          "NetAmount": 845.4
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 1,
+          "UnitPrice": 29.23,
+          "VatRate": 20,
+          "NetAmount": 29.23
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 327.89,
+          "VatRate": 20,
+          "NetAmount": 983.67
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 148.31,
+          "VatRate": 5,
+          "NetAmount": 148.31
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 311.21,
+          "VatRate": 20,
+          "NetAmount": 933.63
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 2,
+          "UnitPrice": 174.64,
+          "VatRate": 0,
+          "NetAmount": 349.28
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 3,
+          "UnitPrice": 118.58,
+          "VatRate": 20,
+          "NetAmount": 355.74
+        }
+      ],
+      "NetTotal": 17115.95,
+      "VatTotal": 2594.51,
+      "GrossTotal": 19710.46,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.96,
+        "DueDate": 0.96,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Invoice spans 2 pages; 42 line items extracted (34 on page 1, 8 on page 2).",
+        "Dates printed as dd.mm.yy (09.06.26, 24.07.26) and interpreted day-first.",
+        "Invoice includes mixed VAT rates (0%, 5%, 20%)."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 6261,
+    "OutputTokens": 3482
+  },
+  {
+    "File": "invoice-11-classic.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Carroll Office Limited",
+      "SupplierVatNumber": "GB477773583",
+      "InvoiceNumber": "INV-49724",
+      "InvoiceDate": "2026-09-20",
+      "DueDate": "2026-10-04",
+      "PurchaseOrderNumber": "PO105423",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 22,
+          "UnitPrice": 9.39,
+          "VatRate": 20,
+          "NetAmount": 206.58
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 5,
+          "UnitPrice": 12.13,
+          "VatRate": 20,
+          "NetAmount": 60.65
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 114.09,
+          "VatRate": 5,
+          "NetAmount": 114.09
+        }
+      ],
+      "NetTotal": 381.32,
+      "VatTotal": 59.15,
+      "GrossTotal": 440.47,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "The children\u0027s car seat line is charged at the 5% reduced VAT rate.",
+        "The payment method is BACS (sort code 19-48-59, account 87405158).",
+        "The document footer marks this as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3570,
+    "OutputTokens": 671
+  },
+  {
+    "File": "invoice-12-modern-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Kub Supplies Ltd",
+      "SupplierVatNumber": "GB609140953",
+      "InvoiceNumber": "NYC7752",
+      "InvoiceDate": "2026-04-08",
+      "DueDate": "2026-04-22",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 8,
+          "UnitPrice": 9.03,
+          "VatRate": 20,
+          "NetAmount": 72.24
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 19,
+          "UnitPrice": 82.62,
+          "VatRate": 20,
+          "NetAmount": 1569.78
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 10,
+          "UnitPrice": 4.55,
+          "VatRate": 20,
+          "NetAmount": 45.5
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 142.03,
+          "VatRate": 5,
+          "NetAmount": 426.09
+        }
+      ],
+      "NetTotal": 2113.61,
+      "VatTotal": 358.8,
+      "GrossTotal": 2472.41,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.97,
+        "Lines": 0.96
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Children\u0027s car seat is charged at the 5% reduced VAT rate.",
+        "Printed VAT of \u00A3358.80 is 1p lower than per-line VAT calculation (\u00A3358.81), likely a rounding difference."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 962
+  },
+  {
+    "File": "invoice-13-minimal.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "King Trading Ltd",
+      "SupplierVatNumber": "GB838139096",
+      "InvoiceNumber": "INV-14650",
+      "InvoiceDate": "2026-02-28",
+      "DueDate": "2026-03-14",
+      "PurchaseOrderNumber": "PO252040",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 1,
+          "UnitPrice": 100.76,
+          "VatRate": 20,
+          "NetAmount": 100.76
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 3,
+          "UnitPrice": 6.69,
+          "VatRate": 20,
+          "NetAmount": 20.07
+        }
+      ],
+      "NetTotal": 120.83,
+      "VatTotal": 24.17,
+      "GrossTotal": 145,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.98,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Purchase order number taken from the \u0027Your ref\u0027 field.",
+        "Payment is by BACS to sort code 91-41-31, account 60339917.",
+        "The footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3561,
+    "OutputTokens": 541
+  },
+  {
+    "File": "invoice-14-letterhead-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Sipes Office Ltd",
+      "SupplierVatNumber": "GB592617030",
+      "InvoiceNumber": "JAA4358",
+      "InvoiceDate": "2026-02-11",
+      "DueDate": "2026-03-13",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 1,
+          "UnitPrice": 24.81,
+          "VatRate": 20,
+          "NetAmount": 24.81
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 13,
+          "UnitPrice": 31.61,
+          "VatRate": 0,
+          "NetAmount": 410.93
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 2,
+          "UnitPrice": 335.55,
+          "VatRate": 20,
+          "NetAmount": 671.1
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 22,
+          "UnitPrice": 25.83,
+          "VatRate": 20,
+          "NetAmount": 568.26
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 18,
+          "UnitPrice": 5.08,
+          "VatRate": 20,
+          "NetAmount": 91.44
+        }
+      ],
+      "NetTotal": 1766.54,
+      "VatTotal": 271.12,
+      "GrossTotal": 2037.66,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Payment by BACS: sort code 20-75-83, account 58841692."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 731
+  },
+  {
+    "File": "invoice-15-compact.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Mann Trading Ltd",
+      "SupplierVatNumber": "GB710316442",
+      "InvoiceNumber": "NPR1558",
+      "InvoiceDate": "2026-08-22",
+      "DueDate": "2026-09-21",
+      "PurchaseOrderNumber": "PO898311",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 12,
+          "UnitPrice": 27.08,
+          "VatRate": 20,
+          "NetAmount": 324.96
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 22,
+          "UnitPrice": 36.25,
+          "VatRate": 20,
+          "NetAmount": 797.5
+        }
+      ],
+      "NetTotal": 1122.46,
+      "VatTotal": 224.49,
+      "GrossTotal": 1346.95,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.95,
+        "DueDate": 0.95,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Dates printed with two-digit years (22.08.26, 21.09.26), interpreted as 2026.",
+        "Document footer states it is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3554,
+    "OutputTokens": 545
+  },
+  {
+    "File": "invoice-16-classic.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Mitchell Print LLP",
+      "SupplierVatNumber": "GB160293967",
+      "InvoiceNumber": "980155",
+      "InvoiceDate": "2026-09-25",
+      "DueDate": null,
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 136.99,
+          "VatRate": 5,
+          "NetAmount": 136.99
+        }
+      ],
+      "NetTotal": 136.99,
+      "VatTotal": 6.85,
+      "GrossTotal": 143.84,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0,
+        "PurchaseOrderNumber": 0,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No due date or purchase order number is printed on the invoice.",
+        "The line is charged at the 5% reduced VAT rate.",
+        "Payment is by BACS (sort code 91-15-68, account 62130296)."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3494,
+    "OutputTokens": 453
+  },
+  {
+    "File": "invoice-17-modern.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Maggio Supplies LLP",
+      "SupplierVatNumber": "GB751419013",
+      "InvoiceNumber": "INV-50296",
+      "InvoiceDate": "2026-03-22",
+      "DueDate": "2026-04-21",
+      "PurchaseOrderNumber": "PO244949",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 16,
+          "UnitPrice": 66.23,
+          "VatRate": 20,
+          "NetAmount": 1059.68
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 1269,
+          "UnitPrice": 0.2389,
+          "VatRate": 5,
+          "NetAmount": 303.16
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 97.19,
+          "VatRate": 20,
+          "NetAmount": 291.57
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 319.83,
+          "VatRate": 20,
+          "NetAmount": 319.83
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 104.64,
+          "VatRate": 20,
+          "NetAmount": 209.28
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 1,
+          "UnitPrice": 76.17,
+          "VatRate": 20,
+          "NetAmount": 76.17
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 5,
+          "UnitPrice": 32.21,
+          "VatRate": 0,
+          "NetAmount": 161.05
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 2,
+          "UnitPrice": 15.32,
+          "VatRate": 20,
+          "NetAmount": 30.64
+        }
+      ],
+      "NetTotal": 2451.38,
+      "VatTotal": 412.59,
+      "GrossTotal": 2863.97,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Invoice includes mixed VAT rates (20%, 5% and 0%).",
+        "Document footer states it is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3652,
+    "OutputTokens": 1040
+  },
+  {
+    "File": "invoice-18-minimal-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "NeedsReview",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Price Facilities Ltd",
+      "SupplierVatNumber": null,
+      "InvoiceNumber": "NDB6286",
+      "InvoiceDate": "2026-06-26",
+      "DueDate": "2026-07-26",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Catering: working lunch per head",
+          "Quantity": 10,
+          "UnitPrice": 8.75,
+          "VatRate": 20,
+          "NetAmount": 87.5
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 1,
+          "UnitPrice": 232.07,
+          "VatRate": 20,
+          "NetAmount": 232.07
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 1,
+          "UnitPrice": 8.28,
+          "VatRate": 20,
+          "NetAmount": 8.28
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 17,
+          "UnitPrice": 7.83,
+          "VatRate": 0,
+          "NetAmount": 133.11
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 1,
+          "UnitPrice": 178.95,
+          "VatRate": 20,
+          "NetAmount": 178.95
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 1,
+          "UnitPrice": 73.52,
+          "VatRate": 20,
+          "NetAmount": 73.52
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 6,
+          "UnitPrice": 65.21,
+          "VatRate": 20,
+          "NetAmount": 391.26
+        }
+      ],
+      "NetTotal": 1104.69,
+      "VatTotal": 194.32,
+      "GrossTotal": 1299.01,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.9,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [
+        "The invoice charges VAT but does not show the supplier\u0027s VAT registration number."
+      ],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Postage and packing is charged at 0% VAT."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 1064
+  },
+  {
+    "File": "invoice-19-letterhead.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Rodriguez Office LLP",
+      "SupplierVatNumber": "GB139243275",
+      "InvoiceNumber": "SI/26/7059",
+      "InvoiceDate": "2026-11-25",
+      "DueDate": "2027-01-09",
+      "PurchaseOrderNumber": "PO394954",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 2,
+          "UnitPrice": 167.4,
+          "VatRate": 20,
+          "NetAmount": 334.8
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 220.83,
+          "VatRate": 20,
+          "NetAmount": 220.83
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 9,
+          "UnitPrice": 51.25,
+          "VatRate": 20,
+          "NetAmount": 461.25
+        }
+      ],
+      "NetTotal": 1016.88,
+      "VatTotal": 203.38,
+      "GrossTotal": 1220.26,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.98,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Two separate line items share the description \u0027Cleaning services, weekly\u0027 at different unit prices.",
+        "The footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3556,
+    "OutputTokens": 624
+  },
+  {
+    "File": "invoice-20-compact-multipage.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Denesik Services Ltd",
+      "SupplierVatNumber": "GB523900014",
+      "InvoiceNumber": "WUE2773",
+      "InvoiceDate": "2026-10-20",
+      "DueDate": "2026-11-19",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 20,
+          "UnitPrice": 42.96,
+          "VatRate": 20,
+          "NetAmount": 859.2
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 21,
+          "UnitPrice": 24.37,
+          "VatRate": 0,
+          "NetAmount": 511.77
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 3,
+          "UnitPrice": 27.66,
+          "VatRate": 20,
+          "NetAmount": 82.98
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 1,
+          "UnitPrice": 16.6,
+          "VatRate": 20,
+          "NetAmount": 16.6
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 16,
+          "UnitPrice": 34.08,
+          "VatRate": 0,
+          "NetAmount": 545.28
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 147.32,
+          "VatRate": 5,
+          "NetAmount": 441.96
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 1,
+          "UnitPrice": 129.27,
+          "VatRate": 20,
+          "NetAmount": 129.27
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 12,
+          "UnitPrice": 47.75,
+          "VatRate": 20,
+          "NetAmount": 573.0
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 2,
+          "UnitPrice": 46.14,
+          "VatRate": 20,
+          "NetAmount": 92.28
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 154.54,
+          "VatRate": 5,
+          "NetAmount": 154.54
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 3,
+          "UnitPrice": 122.39,
+          "VatRate": 20,
+          "NetAmount": 367.17
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 5,
+          "UnitPrice": 29.62,
+          "VatRate": 20,
+          "NetAmount": 148.1
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 6,
+          "UnitPrice": 12.13,
+          "VatRate": 20,
+          "NetAmount": 72.78
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 23,
+          "UnitPrice": 50.18,
+          "VatRate": 0,
+          "NetAmount": 1154.14
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 270.79,
+          "VatRate": 20,
+          "NetAmount": 270.79
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 7,
+          "UnitPrice": 63.68,
+          "VatRate": 20,
+          "NetAmount": 445.76
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 12,
+          "UnitPrice": 40.15,
+          "VatRate": 20,
+          "NetAmount": 481.8
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 1,
+          "UnitPrice": 84.44,
+          "VatRate": 20,
+          "NetAmount": 84.44
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 2104,
+          "UnitPrice": 0.2793,
+          "VatRate": 5,
+          "NetAmount": 587.65
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 206.98,
+          "VatRate": 20,
+          "NetAmount": 413.96
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 21,
+          "UnitPrice": 29.11,
+          "VatRate": 20,
+          "NetAmount": 611.31
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 1,
+          "UnitPrice": 212.65,
+          "VatRate": 0,
+          "NetAmount": 212.65
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 21,
+          "UnitPrice": 24.21,
+          "VatRate": 0,
+          "NetAmount": 508.41
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 11,
+          "UnitPrice": 12.84,
+          "VatRate": 20,
+          "NetAmount": 141.24
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 62.82,
+          "VatRate": 20,
+          "NetAmount": 188.46
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 90.86,
+          "VatRate": 5,
+          "NetAmount": 90.86
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 10,
+          "UnitPrice": 9.41,
+          "VatRate": 0,
+          "NetAmount": 94.1
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 23,
+          "UnitPrice": 28.0,
+          "VatRate": 0,
+          "NetAmount": 644.0
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 12,
+          "UnitPrice": 65.67,
+          "VatRate": 20,
+          "NetAmount": 788.04
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 3,
+          "UnitPrice": 102.8,
+          "VatRate": 20,
+          "NetAmount": 308.4
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 19,
+          "UnitPrice": 8.02,
+          "VatRate": 20,
+          "NetAmount": 152.38
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 11,
+          "UnitPrice": 6.04,
+          "VatRate": 20,
+          "NetAmount": 66.44
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 5,
+          "UnitPrice": 38.69,
+          "VatRate": 0,
+          "NetAmount": 193.45
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 9,
+          "UnitPrice": 12.4,
+          "VatRate": 0,
+          "NetAmount": 111.6
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 2584,
+          "UnitPrice": 0.3142,
+          "VatRate": 5,
+          "NetAmount": 811.89
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 9,
+          "UnitPrice": 31.09,
+          "VatRate": 0,
+          "NetAmount": 279.81
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 221.01,
+          "VatRate": 20,
+          "NetAmount": 221.01
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 3,
+          "UnitPrice": 6.4,
+          "VatRate": 20,
+          "NetAmount": 19.2
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 1905,
+          "UnitPrice": 0.2381,
+          "VatRate": 5,
+          "NetAmount": 453.58
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 14,
+          "UnitPrice": 8.13,
+          "VatRate": 20,
+          "NetAmount": 113.82
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 8,
+          "UnitPrice": 3.4,
+          "VatRate": 20,
+          "NetAmount": 27.2
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 3782,
+          "UnitPrice": 0.1898,
+          "VatRate": 5,
+          "NetAmount": 717.82
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 91.92,
+          "VatRate": 20,
+          "NetAmount": 183.84
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 24,
+          "UnitPrice": 4.43,
+          "VatRate": 20,
+          "NetAmount": 106.32
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 95.19,
+          "VatRate": 20,
+          "NetAmount": 285.57
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 159.5,
+          "VatRate": 5,
+          "NetAmount": 159.5
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 3,
+          "UnitPrice": 70.94,
+          "VatRate": 20,
+          "NetAmount": 212.82
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 1,
+          "UnitPrice": 16.65,
+          "VatRate": 0,
+          "NetAmount": 16.65
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 24,
+          "UnitPrice": 22.57,
+          "VatRate": 20,
+          "NetAmount": 541.68
+        }
+      ],
+      "NetTotal": 15695.52,
+      "VatTotal": 1772.06,
+      "GrossTotal": 17467.58,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.98,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.95,
+        "DueDate": 0.95,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Dates printed as dd.mm.yy (20.10.26, 19.11.26) and interpreted as 2026.",
+        "Invoice spans 2 pages; 49 line items extracted."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 6418,
+    "OutputTokens": 4365
+  },
+  {
+    "File": "invoice-21-classic-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Carter Facilities Ltd",
+      "SupplierVatNumber": "GB418948814",
+      "InvoiceNumber": "SI/26/5502",
+      "InvoiceDate": "2026-02-20",
+      "DueDate": "2026-04-06",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 9,
+          "UnitPrice": 66.35,
+          "VatRate": 20,
+          "NetAmount": 597.15
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 19,
+          "UnitPrice": 65.39,
+          "VatRate": 20,
+          "NetAmount": 1242.41
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 12,
+          "UnitPrice": 39.99,
+          "VatRate": 20,
+          "NetAmount": 479.88
+        }
+      ],
+      "NetTotal": 2319.44,
+      "VatTotal": 463.89,
+      "GrossTotal": 2783.33,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.96,
+        "InvoiceNumber": 0.96,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.97,
+        "Lines": 0.96
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 556
+  },
+  {
+    "File": "invoice-22-modern.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Murray Print LLP",
+      "SupplierVatNumber": "GB142730013",
+      "InvoiceNumber": "TZV7108",
+      "InvoiceDate": "2026-04-19",
+      "DueDate": "2026-05-03",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 3677,
+          "UnitPrice": 0.2695,
+          "VatRate": 5,
+          "NetAmount": 990.95
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 16,
+          "UnitPrice": 20.84,
+          "VatRate": 0,
+          "NetAmount": 333.44
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 2,
+          "UnitPrice": 18.54,
+          "VatRate": 20,
+          "NetAmount": 37.08
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 9,
+          "UnitPrice": 13.38,
+          "VatRate": 20,
+          "NetAmount": 120.42
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 14,
+          "UnitPrice": 12.59,
+          "VatRate": 0,
+          "NetAmount": 176.26
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 3,
+          "UnitPrice": 90.85,
+          "VatRate": 20,
+          "NetAmount": 272.55
+        }
+      ],
+      "NetTotal": 1930.7,
+      "VatTotal": 135.56,
+      "GrossTotal": 2066.26,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "The invoice has mixed VAT rates (5%, 0% and 20%).",
+        "The footer marks this as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3592,
+    "OutputTokens": 872
+  },
+  {
+    "File": "invoice-23-minimal.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Lockman Trading Ltd",
+      "SupplierVatNumber": "GB175893812",
+      "InvoiceNumber": "INV-24742",
+      "InvoiceDate": "2026-09-09",
+      "DueDate": "2026-10-09",
+      "PurchaseOrderNumber": "PO419424",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 76.38,
+          "VatRate": 5,
+          "NetAmount": 229.14
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 16,
+          "UnitPrice": 55.11,
+          "VatRate": 20,
+          "NetAmount": 881.76
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 8,
+          "UnitPrice": 13.62,
+          "VatRate": 20,
+          "NetAmount": 108.96
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 1,
+          "UnitPrice": 5.34,
+          "VatRate": 20,
+          "NetAmount": 5.34
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 9,
+          "UnitPrice": 7.93,
+          "VatRate": 20,
+          "NetAmount": 71.37
+        }
+      ],
+      "NetTotal": 1296.57,
+      "VatTotal": 224.95,
+      "GrossTotal": 1521.52,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Children\u0027s car seat line is charged at the 5% reduced VAT rate; other lines at 20%.",
+        "Hi-vis vest, size L appears on two lines with different unit prices (\u00A35.34 and \u00A37.93)."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3622,
+    "OutputTokens": 1101
+  },
+  {
+    "File": "invoice-24-letterhead-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "O\u0027Kon Print Ltd",
+      "SupplierVatNumber": "GB838122034",
+      "InvoiceNumber": "INV-85508",
+      "InvoiceDate": "2026-03-09",
+      "DueDate": null,
+      "PurchaseOrderNumber": "PO797981",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 23,
+          "UnitPrice": 18.41,
+          "VatRate": 20,
+          "NetAmount": 423.43
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 3,
+          "UnitPrice": 24.43,
+          "VatRate": 20,
+          "NetAmount": 73.29
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 3,
+          "UnitPrice": 221.06,
+          "VatRate": 0,
+          "NetAmount": 663.18
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 3,
+          "UnitPrice": 12.33,
+          "VatRate": 0,
+          "NetAmount": 36.99
+        }
+      ],
+      "NetTotal": 1196.89,
+      "VatTotal": 99.34,
+      "GrossTotal": 1296.23,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.96,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.9,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No due date is printed on the invoice.",
+        "Payment by BACS, sort code 75-41-55, account 88454504.",
+        "The footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 705
+  },
+  {
+    "File": "invoice-25-compact.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Glover Print LLP",
+      "SupplierVatNumber": "GB716526513",
+      "InvoiceNumber": "SI/26/4570",
+      "InvoiceDate": "2026-09-12",
+      "DueDate": "2026-10-27",
+      "PurchaseOrderNumber": "PO512441",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 18,
+          "UnitPrice": 8.25,
+          "VatRate": 20,
+          "NetAmount": 148.5
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 96.4,
+          "VatRate": 5,
+          "NetAmount": 289.2
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 2,
+          "UnitPrice": 25.56,
+          "VatRate": 20,
+          "NetAmount": 51.12
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 2,
+          "UnitPrice": 79.34,
+          "VatRate": 20,
+          "NetAmount": 158.68
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 3198,
+          "UnitPrice": 0.2274,
+          "VatRate": 5,
+          "NetAmount": 727.23
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 13,
+          "UnitPrice": 5.35,
+          "VatRate": 20,
+          "NetAmount": 69.55
+        }
+      ],
+      "NetTotal": 1444.28,
+      "VatTotal": 136.39,
+      "GrossTotal": 1580.67,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.95,
+        "DueDate": 0.95,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Dates are printed with two-digit years (12.09.26, 27.10.26) and were read day-first as 2026.",
+        "\u0027Hi-vis vest, size L\u0027 appears on two lines with different unit prices (\u00A38.25 and \u00A35.35).",
+        "The footer states this is a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3635,
+    "OutputTokens": 1013
+  },
+  {
+    "File": "invoice-26-classic.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Cormier Trading LLP",
+      "SupplierVatNumber": "GB213425353",
+      "InvoiceNumber": "INV-80681",
+      "InvoiceDate": "2026-10-05",
+      "DueDate": "2026-12-04",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 3,
+          "UnitPrice": 81.44,
+          "VatRate": 20,
+          "NetAmount": 244.32
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 2,
+          "UnitPrice": 61.04,
+          "VatRate": 20,
+          "NetAmount": 122.08
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 22,
+          "UnitPrice": 43.26,
+          "VatRate": 20,
+          "NetAmount": 951.72
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 9,
+          "UnitPrice": 33.79,
+          "VatRate": 20,
+          "NetAmount": 304.11
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 24,
+          "UnitPrice": 47.77,
+          "VatRate": 0,
+          "NetAmount": 1146.48
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 20,
+          "UnitPrice": 88.68,
+          "VatRate": 20,
+          "NetAmount": 1773.6
+        }
+      ],
+      "NetTotal": 4542.31,
+      "VatTotal": 679.17,
+      "GrossTotal": 5221.48,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.98,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "The document is marked as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3636,
+    "OutputTokens": 886
+  },
+  {
+    "File": "invoice-27-modern.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Bailey Office LLP",
+      "SupplierVatNumber": null,
+      "InvoiceNumber": "955168",
+      "InvoiceDate": "2026-04-13",
+      "DueDate": "2026-04-27",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 3977,
+          "UnitPrice": 0.2023,
+          "VatRate": 5,
+          "NetAmount": 804.55
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 12,
+          "UnitPrice": 14,
+          "VatRate": 20,
+          "NetAmount": 168
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 1,
+          "UnitPrice": 20.23,
+          "VatRate": 20,
+          "NetAmount": 20.23
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 13,
+          "UnitPrice": 21.08,
+          "VatRate": 0,
+          "NetAmount": 274.04
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 11,
+          "UnitPrice": 44.88,
+          "VatRate": 20,
+          "NetAmount": 493.68
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 10,
+          "UnitPrice": 23.38,
+          "VatRate": 20,
+          "NetAmount": 233.8
+        }
+      ],
+      "NetTotal": 1994.3,
+      "VatTotal": 223.37,
+      "GrossTotal": 2217.67,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.9,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.98,
+        "DueDate": 0.98,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No supplier VAT registration number is printed on the invoice, although VAT is charged.",
+        "No purchase order number or customer reference is shown.",
+        "The document is marked as a synthetic sample invoice generated for a software demonstration."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3600,
+    "OutputTokens": 1135
+  },
+  {
+    "File": "invoice-28-minimal-scan.jpg",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Rohan Office Ltd",
+      "SupplierVatNumber": "GB686590398",
+      "InvoiceNumber": "VYL2289",
+      "InvoiceDate": "2026-08-11",
+      "DueDate": "2026-08-25",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 23,
+          "UnitPrice": 22.46,
+          "VatRate": 20,
+          "NetAmount": 516.58
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 2715,
+          "UnitPrice": 0.2689,
+          "VatRate": 5,
+          "NetAmount": 730.06
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 138.18,
+          "VatRate": 20,
+          "NetAmount": 276.36
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 9,
+          "UnitPrice": 8.25,
+          "VatRate": 20,
+          "NetAmount": 74.25
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 73.87,
+          "VatRate": 5,
+          "NetAmount": 221.61
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 1,
+          "UnitPrice": 11.99,
+          "VatRate": 20,
+          "NetAmount": 11.99
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 942,
+          "UnitPrice": 0.3042,
+          "VatRate": 5,
+          "NetAmount": 286.56
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 16,
+          "UnitPrice": 75.56,
+          "VatRate": 20,
+          "NetAmount": 1208.96
+        }
+      ],
+      "NetTotal": 3326.37,
+      "VatTotal": 479.54,
+      "GrossTotal": 3805.91,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.97,
+        "Lines": 0.96
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Domestic fuel appears on two lines at different unit prices."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3151,
+    "OutputTokens": 1077
+  },
+  {
+    "File": "invoice-29-letterhead.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "Koch Trading LLP",
+      "SupplierVatNumber": "GB176687361",
+      "InvoiceNumber": "899577",
+      "InvoiceDate": "2026-07-03",
+      "DueDate": "2026-08-17",
+      "PurchaseOrderNumber": null,
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 1,
+          "UnitPrice": 107.36,
+          "VatRate": 20,
+          "NetAmount": 107.36
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 6,
+          "UnitPrice": 42.59,
+          "VatRate": 20,
+          "NetAmount": 255.54
+        },
+        {
+          "Description": "Catering: working lunch per head",
+          "Quantity": 12,
+          "UnitPrice": 8.01,
+          "VatRate": 20,
+          "NetAmount": 96.12
+        },
+        {
+          "Description": "Training course: manual handling",
+          "Quantity": 3,
+          "UnitPrice": 158.34,
+          "VatRate": 0,
+          "NetAmount": 475.02
+        }
+      ],
+      "NetTotal": 934.04,
+      "VatTotal": 91.8,
+      "GrossTotal": 1025.84,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.98,
+        "InvoiceDate": 0.97,
+        "DueDate": 0.97,
+        "PurchaseOrderNumber": 0.9,
+        "Totals": 0.98,
+        "Lines": 0.97
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "No purchase order number is shown on the invoice.",
+        "Training course line is charged at 0% VAT."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 3575,
+    "OutputTokens": 648
+  },
+  {
+    "File": "invoice-30-compact-multipage.pdf",
+    "Error": null,
+    "correct": true,
+    "decision": "AutoApprove",
+    "wrongFields": [],
+    "issues": [],
+    "lowConfidence": [],
+    "extracted": {
+      "SupplierName": "O\u0027Reilly Services Limited",
+      "SupplierVatNumber": "GB240277614",
+      "InvoiceNumber": "SI/26/5384",
+      "InvoiceDate": "2026-02-11",
+      "DueDate": "2026-03-28",
+      "PurchaseOrderNumber": "PO913442",
+      "Currency": "GBP",
+      "Lines": [
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 23,
+          "UnitPrice": 12.33,
+          "VatRate": 20,
+          "NetAmount": 283.59
+        },
+        {
+          "Description": "Waste collection, 1100L bin",
+          "Quantity": 19,
+          "UnitPrice": 24.1,
+          "VatRate": 20,
+          "NetAmount": 457.9
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 6,
+          "UnitPrice": 9.65,
+          "VatRate": 20,
+          "NetAmount": 57.9
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 1,
+          "UnitPrice": 153.87,
+          "VatRate": 5,
+          "NetAmount": 153.87
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 1,
+          "UnitPrice": 235.26,
+          "VatRate": 20,
+          "NetAmount": 235.26
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 1,
+          "UnitPrice": 81.5,
+          "VatRate": 20,
+          "NetAmount": 81.5
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 9,
+          "UnitPrice": 22.99,
+          "VatRate": 20,
+          "NetAmount": 206.91
+        },
+        {
+          "Description": "Van hire, per day",
+          "Quantity": 1,
+          "UnitPrice": 87.67,
+          "VatRate": 20,
+          "NetAmount": 87.67
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 2,
+          "UnitPrice": 40.44,
+          "VatRate": 20,
+          "NetAmount": 80.88
+        },
+        {
+          "Description": "Software subscription, per user per month",
+          "Quantity": 22,
+          "UnitPrice": 7.91,
+          "VatRate": 20,
+          "NetAmount": 174.02
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 359.19,
+          "VatRate": 20,
+          "NetAmount": 1077.57
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 3,
+          "UnitPrice": 46.75,
+          "VatRate": 0,
+          "NetAmount": 140.25
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 24,
+          "UnitPrice": 31.85,
+          "VatRate": 20,
+          "NetAmount": 764.4
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 7,
+          "UnitPrice": 49.39,
+          "VatRate": 20,
+          "NetAmount": 345.73
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 5,
+          "UnitPrice": 17.12,
+          "VatRate": 20,
+          "NetAmount": 85.6
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 2,
+          "UnitPrice": 11.11,
+          "VatRate": 20,
+          "NetAmount": 22.22
+        },
+        {
+          "Description": "Steel fixings, M8 (box of 100)",
+          "Quantity": 9,
+          "UnitPrice": 11.72,
+          "VatRate": 20,
+          "NetAmount": 105.48
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 12,
+          "UnitPrice": 6.68,
+          "VatRate": 20,
+          "NetAmount": 80.16
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 14,
+          "UnitPrice": 24.93,
+          "VatRate": 20,
+          "NetAmount": 349.02
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 125.04,
+          "VatRate": 20,
+          "NetAmount": 375.12
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 24,
+          "UnitPrice": 12.01,
+          "VatRate": 0,
+          "NetAmount": 288.24
+        },
+        {
+          "Description": "Domestic fuel (kWh)",
+          "Quantity": 2938,
+          "UnitPrice": 0.2333,
+          "VatRate": 5,
+          "NetAmount": 685.44
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 1,
+          "UnitPrice": 211.32,
+          "VatRate": 20,
+          "NetAmount": 211.32
+        },
+        {
+          "Description": "Hi-vis vest, size L",
+          "Quantity": 2,
+          "UnitPrice": 8.4,
+          "VatRate": 20,
+          "NetAmount": 16.8
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 3,
+          "UnitPrice": 39.09,
+          "VatRate": 20,
+          "NetAmount": 117.27
+        },
+        {
+          "Description": "Monthly cloud backup licence",
+          "Quantity": 13,
+          "UnitPrice": 54.94,
+          "VatRate": 20,
+          "NetAmount": 714.22
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 2,
+          "UnitPrice": 84.58,
+          "VatRate": 5,
+          "NetAmount": 169.16
+        },
+        {
+          "Description": "Postage and packing",
+          "Quantity": 24,
+          "UnitPrice": 23.35,
+          "VatRate": 0,
+          "NetAmount": 560.4
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 17,
+          "UnitPrice": 19.03,
+          "VatRate": 20,
+          "NetAmount": 323.51
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 6,
+          "UnitPrice": 21.56,
+          "VatRate": 20,
+          "NetAmount": 129.36
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 309.88,
+          "VatRate": 20,
+          "NetAmount": 929.64
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 3,
+          "UnitPrice": 87.82,
+          "VatRate": 20,
+          "NetAmount": 263.46
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 3,
+          "UnitPrice": 230.43,
+          "VatRate": 20,
+          "NetAmount": 691.29
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 4,
+          "UnitPrice": 15.97,
+          "VatRate": 0,
+          "NetAmount": 63.88
+        },
+        {
+          "Description": "Children\u0027s car seat",
+          "Quantity": 3,
+          "UnitPrice": 153.48,
+          "VatRate": 5,
+          "NetAmount": 460.44
+        },
+        {
+          "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+          "Quantity": 2,
+          "UnitPrice": 26.06,
+          "VatRate": 20,
+          "NetAmount": 52.12
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 3,
+          "UnitPrice": 110.91,
+          "VatRate": 20,
+          "NetAmount": 332.73
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 1,
+          "UnitPrice": 85.79,
+          "VatRate": 20,
+          "NetAmount": 85.79
+        },
+        {
+          "Description": "Printed leaflets, A5 (1,000)",
+          "Quantity": 1,
+          "UnitPrice": 148.45,
+          "VatRate": 20,
+          "NetAmount": 148.45
+        },
+        {
+          "Description": "Office chair, mesh back",
+          "Quantity": 2,
+          "UnitPrice": 181.28,
+          "VatRate": 20,
+          "NetAmount": 362.56
+        },
+        {
+          "Description": "Pallet delivery charge",
+          "Quantity": 22,
+          "UnitPrice": 53.91,
+          "VatRate": 20,
+          "NetAmount": 1186.02
+        },
+        {
+          "Description": "Hourly IT support",
+          "Quantity": 5,
+          "UnitPrice": 50.68,
+          "VatRate": 20,
+          "NetAmount": 253.4
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 4,
+          "UnitPrice": 7.47,
+          "VatRate": 20,
+          "NetAmount": 29.88
+        },
+        {
+          "Description": "Cleaning services, weekly",
+          "Quantity": 3,
+          "UnitPrice": 166.77,
+          "VatRate": 20,
+          "NetAmount": 500.31
+        },
+        {
+          "Description": "Timber, 47x100mm, 4.8m length",
+          "Quantity": 9,
+          "UnitPrice": 10.39,
+          "VatRate": 20,
+          "NetAmount": 93.51
+        },
+        {
+          "Description": "Toner cartridge, black",
+          "Quantity": 2,
+          "UnitPrice": 80.15,
+          "VatRate": 20,
+          "NetAmount": 160.3
+        },
+        {
+          "Description": "Books: technical reference",
+          "Quantity": 7,
+          "UnitPrice": 44.58,
+          "VatRate": 0,
+          "NetAmount": 312.06
+        }
+      ],
+      "NetTotal": 14306.61,
+      "VatTotal": 2368.02,
+      "GrossTotal": 16674.63,
+      "Confidence": {
+        "SupplierName": 0.98,
+        "SupplierVatNumber": 0.97,
+        "InvoiceNumber": 0.97,
+        "InvoiceDate": 0.96,
+        "DueDate": 0.96,
+        "PurchaseOrderNumber": 0.97,
+        "Totals": 0.97,
+        "Lines": 0.95
+      },
+      "ReviewReasons": [],
+      "Notes": [
+        "Invoice spans 2 pages; 47 line items extracted.",
+        "Invoice includes lines at 0% and 5% VAT as well as 20%."
+      ]
+    },
+    "model": "claude-opus-5-5",
+    "InputTokens": 6423,
+    "OutputTokens": 3806
+  }
+]

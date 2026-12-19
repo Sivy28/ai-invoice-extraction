@@ -4,7 +4,20 @@ Reads supplier invoices (PDFs and scanned images), extracts the header and every
 
 It is built the way the job is built for a real finance team: nothing questionable reaches the ledger without someone looking at it, the same invoice can't be posted twice, and every decision is recorded.
 
-> **Results:** run `tools/Evaluate` (below) to produce `results/results.md`, then paste its summary table here.
+## Results
+
+All 30 sample invoices, Claude Opus 5.5 at high effort, confidence threshold 0.9 ([full results](results/results.md)):
+
+| Measure | Result |
+|---|---|
+| Invoices extracted fully correctly (every header field and every line) | **30 of 30** |
+| Posted automatically | 28 of 30 |
+| Posted automatically but wrong (the number that must stay at zero) | **0** |
+| Sent to review | 2, both invoices that charge VAT without showing the supplier's VAT number |
+| Average time per invoice | 8.5 s |
+| API cost | $1.13 for all 30 (about 3p per invoice) |
+
+These are synthetic invoices, so treat the figures as a demonstration of the method rather than a promise for any particular supplier's paperwork. The evaluator exists so the same measurement can be run on a sample of real invoices before anything goes live.
 
 ## What it does
 
