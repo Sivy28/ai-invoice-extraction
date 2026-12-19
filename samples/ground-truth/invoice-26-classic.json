@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Cormier Trading LLP",
+  "SupplierVatNumber": "GB213425353",
+  "InvoiceNumber": "INV-80681",
+  "InvoiceDate": "2026-10-05",
+  "DueDate": "2026-12-04",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 3,
+      "UnitPrice": 81.44,
+      "VatRate": 20,
+      "NetAmount": 244.32
+    },
+    {
+      "Description": "Toner cartridge, black",
+      "Quantity": 2,
+      "UnitPrice": 61.04,
+      "VatRate": 20,
+      "NetAmount": 122.08
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 22,
+      "UnitPrice": 43.26,
+      "VatRate": 20,
+      "NetAmount": 951.72
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 9,
+      "UnitPrice": 33.79,
+      "VatRate": 20,
+      "NetAmount": 304.11
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 24,
+      "UnitPrice": 47.77,
+      "VatRate": 0,
+      "NetAmount": 1146.48
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 20,
+      "UnitPrice": 88.68,
+      "VatRate": 20,
+      "NetAmount": 1773.60
+    }
+  ],
+  "NetTotal": 4542.31,
+  "VatTotal": 679.17,
+  "GrossTotal": 5221.48,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

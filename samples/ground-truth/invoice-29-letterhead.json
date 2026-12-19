@@ -1,0 +1,53 @@
+{
+  "SupplierName": "Koch Trading LLP",
+  "SupplierVatNumber": "GB176687361",
+  "InvoiceNumber": "899577",
+  "InvoiceDate": "2026-07-03",
+  "DueDate": "2026-08-17",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 1,
+      "UnitPrice": 107.36,
+      "VatRate": 20,
+      "NetAmount": 107.36
+    },
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 6,
+      "UnitPrice": 42.59,
+      "VatRate": 20,
+      "NetAmount": 255.54
+    },
+    {
+      "Description": "Catering: working lunch per head",
+      "Quantity": 12,
+      "UnitPrice": 8.01,
+      "VatRate": 20,
+      "NetAmount": 96.12
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 3,
+      "UnitPrice": 158.34,
+      "VatRate": 0,
+      "NetAmount": 475.02
+    }
+  ],
+  "NetTotal": 934.04,
+  "VatTotal": 91.80,
+  "GrossTotal": 1025.84,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

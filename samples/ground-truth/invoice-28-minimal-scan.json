@@ -1,0 +1,81 @@
+{
+  "SupplierName": "Rohan Office Ltd",
+  "SupplierVatNumber": "GB686590398",
+  "InvoiceNumber": "VYL2289",
+  "InvoiceDate": "2026-08-11",
+  "DueDate": "2026-08-25",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 23,
+      "UnitPrice": 22.46,
+      "VatRate": 20,
+      "NetAmount": 516.58
+    },
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 2715,
+      "UnitPrice": 0.2689,
+      "VatRate": 5,
+      "NetAmount": 730.06
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 2,
+      "UnitPrice": 138.18,
+      "VatRate": 20,
+      "NetAmount": 276.36
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 9,
+      "UnitPrice": 8.25,
+      "VatRate": 20,
+      "NetAmount": 74.25
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 73.87,
+      "VatRate": 5,
+      "NetAmount": 221.61
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 1,
+      "UnitPrice": 11.99,
+      "VatRate": 20,
+      "NetAmount": 11.99
+    },
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 942,
+      "UnitPrice": 0.3042,
+      "VatRate": 5,
+      "NetAmount": 286.56
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 16,
+      "UnitPrice": 75.56,
+      "VatRate": 20,
+      "NetAmount": 1208.96
+    }
+  ],
+  "NetTotal": 3326.37,
+  "VatTotal": 479.54,
+  "GrossTotal": 3805.91,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

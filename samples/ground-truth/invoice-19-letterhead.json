@@ -1,0 +1,46 @@
+{
+  "SupplierName": "Rodriguez Office LLP",
+  "SupplierVatNumber": "GB139243275",
+  "InvoiceNumber": "SI/26/7059",
+  "InvoiceDate": "2026-11-25",
+  "DueDate": "2027-01-09",
+  "PurchaseOrderNumber": "PO394954",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 2,
+      "UnitPrice": 167.40,
+      "VatRate": 20,
+      "NetAmount": 334.80
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 1,
+      "UnitPrice": 220.83,
+      "VatRate": 20,
+      "NetAmount": 220.83
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 9,
+      "UnitPrice": 51.25,
+      "VatRate": 20,
+      "NetAmount": 461.25
+    }
+  ],
+  "NetTotal": 1016.88,
+  "VatTotal": 203.38,
+  "GrossTotal": 1220.26,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

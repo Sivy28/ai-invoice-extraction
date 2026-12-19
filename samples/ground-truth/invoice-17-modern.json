@@ -1,0 +1,81 @@
+{
+  "SupplierName": "Maggio Supplies LLP",
+  "SupplierVatNumber": "GB751419013",
+  "InvoiceNumber": "INV-50296",
+  "InvoiceDate": "2026-03-22",
+  "DueDate": "2026-04-21",
+  "PurchaseOrderNumber": "PO244949",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 16,
+      "UnitPrice": 66.23,
+      "VatRate": 20,
+      "NetAmount": 1059.68
+    },
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 1269,
+      "UnitPrice": 0.2389,
+      "VatRate": 5,
+      "NetAmount": 303.16
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 3,
+      "UnitPrice": 97.19,
+      "VatRate": 20,
+      "NetAmount": 291.57
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 1,
+      "UnitPrice": 319.83,
+      "VatRate": 20,
+      "NetAmount": 319.83
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 2,
+      "UnitPrice": 104.64,
+      "VatRate": 20,
+      "NetAmount": 209.28
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 1,
+      "UnitPrice": 76.17,
+      "VatRate": 20,
+      "NetAmount": 76.17
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 5,
+      "UnitPrice": 32.21,
+      "VatRate": 0,
+      "NetAmount": 161.05
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 2,
+      "UnitPrice": 15.32,
+      "VatRate": 20,
+      "NetAmount": 30.64
+    }
+  ],
+  "NetTotal": 2451.38,
+  "VatTotal": 412.59,
+  "GrossTotal": 2863.97,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

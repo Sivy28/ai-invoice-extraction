@@ -1,0 +1,60 @@
+{
+  "SupplierName": "Sipes Office Ltd",
+  "SupplierVatNumber": "GB592617030",
+  "InvoiceNumber": "JAA4358",
+  "InvoiceDate": "2026-02-11",
+  "DueDate": "2026-03-13",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 1,
+      "UnitPrice": 24.81,
+      "VatRate": 20,
+      "NetAmount": 24.81
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 13,
+      "UnitPrice": 31.61,
+      "VatRate": 0,
+      "NetAmount": 410.93
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 2,
+      "UnitPrice": 335.55,
+      "VatRate": 20,
+      "NetAmount": 671.10
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 22,
+      "UnitPrice": 25.83,
+      "VatRate": 20,
+      "NetAmount": 568.26
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 18,
+      "UnitPrice": 5.08,
+      "VatRate": 20,
+      "NetAmount": 91.44
+    }
+  ],
+  "NetTotal": 1766.54,
+  "VatTotal": 271.12,
+  "GrossTotal": 2037.66,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

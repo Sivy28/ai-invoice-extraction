@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Murray Print LLP",
+  "SupplierVatNumber": "GB142730013",
+  "InvoiceNumber": "TZV7108",
+  "InvoiceDate": "2026-04-19",
+  "DueDate": "2026-05-03",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 3677,
+      "UnitPrice": 0.2695,
+      "VatRate": 5,
+      "NetAmount": 990.95
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 16,
+      "UnitPrice": 20.84,
+      "VatRate": 0,
+      "NetAmount": 333.44
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 2,
+      "UnitPrice": 18.54,
+      "VatRate": 20,
+      "NetAmount": 37.08
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 9,
+      "UnitPrice": 13.38,
+      "VatRate": 20,
+      "NetAmount": 120.42
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 14,
+      "UnitPrice": 12.59,
+      "VatRate": 0,
+      "NetAmount": 176.26
+    },
+    {
+      "Description": "Toner cartridge, black",
+      "Quantity": 3,
+      "UnitPrice": 90.85,
+      "VatRate": 20,
+      "NetAmount": 272.55
+    }
+  ],
+  "NetTotal": 1930.70,
+  "VatTotal": 135.56,
+  "GrossTotal": 2066.26,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

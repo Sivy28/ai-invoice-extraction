@@ -1,0 +1,60 @@
+{
+  "SupplierName": "Lockman Trading Ltd",
+  "SupplierVatNumber": "GB175893812",
+  "InvoiceNumber": "INV-24742",
+  "InvoiceDate": "2026-09-09",
+  "DueDate": "2026-10-09",
+  "PurchaseOrderNumber": "PO419424",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 76.38,
+      "VatRate": 5,
+      "NetAmount": 229.14
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 16,
+      "UnitPrice": 55.11,
+      "VatRate": 20,
+      "NetAmount": 881.76
+    },
+    {
+      "Description": "Timber, 47x100mm, 4.8m length",
+      "Quantity": 8,
+      "UnitPrice": 13.62,
+      "VatRate": 20,
+      "NetAmount": 108.96
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 1,
+      "UnitPrice": 5.34,
+      "VatRate": 20,
+      "NetAmount": 5.34
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 9,
+      "UnitPrice": 7.93,
+      "VatRate": 20,
+      "NetAmount": 71.37
+    }
+  ],
+  "NetTotal": 1296.57,
+  "VatTotal": 224.95,
+  "GrossTotal": 1521.52,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

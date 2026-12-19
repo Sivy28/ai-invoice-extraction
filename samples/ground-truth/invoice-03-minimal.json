@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Effertz Services Ltd",
+  "SupplierVatNumber": "GB935425265",
+  "InvoiceNumber": "INV-96036",
+  "InvoiceDate": "2026-07-22",
+  "DueDate": "2026-08-05",
+  "PurchaseOrderNumber": "PO899506",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 3,
+      "UnitPrice": 126.99,
+      "VatRate": 20,
+      "NetAmount": 380.97
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 3,
+      "UnitPrice": 80.88,
+      "VatRate": 20,
+      "NetAmount": 242.64
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 2,
+      "UnitPrice": 221.63,
+      "VatRate": 0,
+      "NetAmount": 443.26
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 20,
+      "UnitPrice": 36.15,
+      "VatRate": 20,
+      "NetAmount": 723.00
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 2,
+      "UnitPrice": 182.88,
+      "VatRate": 0,
+      "NetAmount": 365.76
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 3,
+      "UnitPrice": 186.26,
+      "VatRate": 20,
+      "NetAmount": 558.78
+    }
+  ],
+  "NetTotal": 2714.41,
+  "VatTotal": 381.08,
+  "GrossTotal": 3095.49,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

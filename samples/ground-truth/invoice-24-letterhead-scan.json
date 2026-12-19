@@ -1,0 +1,53 @@
+{
+  "SupplierName": "O\u0027Kon Print Ltd",
+  "SupplierVatNumber": "GB838122034",
+  "InvoiceNumber": "INV-85508",
+  "InvoiceDate": "2026-03-09",
+  "DueDate": null,
+  "PurchaseOrderNumber": "PO797981",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 23,
+      "UnitPrice": 18.41,
+      "VatRate": 20,
+      "NetAmount": 423.43
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 3,
+      "UnitPrice": 24.43,
+      "VatRate": 20,
+      "NetAmount": 73.29
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 3,
+      "UnitPrice": 221.06,
+      "VatRate": 0,
+      "NetAmount": 663.18
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 3,
+      "UnitPrice": 12.33,
+      "VatRate": 0,
+      "NetAmount": 36.99
+    }
+  ],
+  "NetTotal": 1196.89,
+  "VatTotal": 99.34,
+  "GrossTotal": 1296.23,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

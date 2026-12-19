@@ -1,0 +1,39 @@
+{
+  "SupplierName": "Satterfield Services Ltd",
+  "SupplierVatNumber": "GB875993351",
+  "InvoiceNumber": "INV-21208",
+  "InvoiceDate": "2026-07-11",
+  "DueDate": "2026-08-25",
+  "PurchaseOrderNumber": "PO907711",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 3,
+      "UnitPrice": 217.90,
+      "VatRate": 20,
+      "NetAmount": 653.70
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 1,
+      "UnitPrice": 77.64,
+      "VatRate": 20,
+      "NetAmount": 77.64
+    }
+  ],
+  "NetTotal": 731.34,
+  "VatTotal": 146.27,
+  "GrossTotal": 877.61,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

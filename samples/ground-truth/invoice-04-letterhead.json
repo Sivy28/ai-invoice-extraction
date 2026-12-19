@@ -1,0 +1,39 @@
+{
+  "SupplierName": "Spencer Services Limited",
+  "SupplierVatNumber": "GB274304064",
+  "InvoiceNumber": "SI/26/7450",
+  "InvoiceDate": "2026-11-15",
+  "DueDate": "2026-12-15",
+  "PurchaseOrderNumber": "PO834075",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 3,
+      "UnitPrice": 26.51,
+      "VatRate": 20,
+      "NetAmount": 79.53
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 3,
+      "UnitPrice": 13.53,
+      "VatRate": 20,
+      "NetAmount": 40.59
+    }
+  ],
+  "NetTotal": 120.12,
+  "VatTotal": 24.02,
+  "GrossTotal": 144.14,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

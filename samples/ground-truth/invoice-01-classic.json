@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Parker Facilities LLP",
+  "SupplierVatNumber": "GB775758867",
+  "InvoiceNumber": "AVY6084",
+  "InvoiceDate": "2026-07-01",
+  "DueDate": "2026-07-15",
+  "PurchaseOrderNumber": "PO421770",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 7,
+      "UnitPrice": 17.16,
+      "VatRate": 20,
+      "NetAmount": 120.12
+    },
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 2825,
+      "UnitPrice": 0.2403,
+      "VatRate": 5,
+      "NetAmount": 678.85
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 14,
+      "UnitPrice": 36.50,
+      "VatRate": 20,
+      "NetAmount": 511.00
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 10,
+      "UnitPrice": 65.12,
+      "VatRate": 20,
+      "NetAmount": 651.20
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 20,
+      "UnitPrice": 66.39,
+      "VatRate": 20,
+      "NetAmount": 1327.80
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 2,
+      "UnitPrice": 109.64,
+      "VatRate": 0,
+      "NetAmount": 219.28
+    }
+  ],
+  "NetTotal": 3508.25,
+  "VatTotal": 555.96,
+  "GrossTotal": 4064.21,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

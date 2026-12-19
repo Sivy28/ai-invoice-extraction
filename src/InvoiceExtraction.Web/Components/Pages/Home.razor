@@ -1,0 +1,122 @@
+﻿@page "/"
+@inject IDbContextFactory<InvoiceDbContext> DbFactory
+@inject IInvoiceExtractor Extractor
+@inject PipelineOptions PipelineOptions
+@inject IConfiguration Config
+
+<PageTitle>Inbox · Invoice extraction</PageTitle>
+
+<h1>Supplier invoice inbox</h1>
+<p class="lede">Drop in PDFs or scans. Claude reads each one; anything it is unsure of, or that fails a check, waits here for a person. Clean invoices are posted straight to the ledger.</p>
+
+<section class="upload">
+    <label class="drop">
+        <InputFile OnChange="OnFilesChosen" multiple accept=".pdf,.png,.jpg,.jpeg" disabled="@busy" />
+        <span>@(busy ? $"Processing {done} of {queued}…" : "Choose invoices (PDF, PNG or JPEG)")</span>
+    </label>
+    @if (Directory.Exists(SamplesFolder))
+    {
+        <button class="secondary" disabled="@busy" @onclick="LoadSamples">Load the 30 sample invoices</button>
+    }
+    @if (error is not null) { <p class="error">@error</p> }
+</section>
+
+<section class="figures">
+    <div><b>@docs.Count(d => d.Status == DocumentStatus.NeedsReview)</b><span>Waiting for review</span></div>
+    <div><b>@docs.Count(d => d.Status == DocumentStatus.Approved && d.AutoApproved)</b><span>Posted automatically</span></div>
+    <div><b>@docs.Count(d => d.Status == DocumentStatus.Approved && !d.AutoApproved)</b><span>Posted after review</span></div>
+    <div><b>@docs.Count(d => d.Status is DocumentStatus.Failed or DocumentStatus.Rejected)</b><span>Rejected or failed</span></div>
+</section>
+
+<table class="grid">
+    <thead><tr><th>Received</th><th>Document</th><th>Status</th><th>Why</th><th></th></tr></thead>
+    <tbody>
+        @foreach (var d in docs)
+        {
+            <tr>
+                <td>@d.ReceivedAt.ToLocalTime().ToString("dd MMM HH:mm")</td>
+                <td>@d.FileName</td>
+                <td><span class="status @d.Status.ToString().ToLowerInvariant()">@StatusText(d)</span></td>
+                <td class="why">@Why(d)</td>
+                <td>@if (d.Status == DocumentStatus.NeedsReview) { <a href="review/@d.Id">Review</a> } else if (d.Status == DocumentStatus.Approved) { <a href="review/@d.Id">View</a> }</td>
+            </tr>
+        }
+        @if (docs.Count == 0) { <tr><td colspan="5">Nothing yet. Upload an invoice or load the samples.</td></tr> }
+    </tbody>
+</table>
+
+@code {
+    private List<InvoiceDocument> docs = [];
+    private bool busy;
+    private int queued, done;
+    private string? error;
+    private string SamplesFolder => Path.GetFullPath(Config["SamplesFolder"] ?? "samples/invoices");
+
+    protected override Task OnInitializedAsync() => Reload();
+
+    private async Task Reload()
+    {
+        await using var db = await DbFactory.CreateDbContextAsync();
+        docs = await db.Documents.AsNoTracking().OrderByDescending(d => d.Id)
+            .Select(d => new InvoiceDocument { Id = d.Id, FileName = d.FileName, Content = Array.Empty<byte>(), Status = d.Status, AutoApproved = d.AutoApproved, ReceivedAt = d.ReceivedAt, AssessmentJson = d.AssessmentJson, Error = d.Error })
+            .ToListAsync();
+    }
+
+    private async Task OnFilesChosen(InputFileChangeEventArgs e)
+    {
+        var files = new List<(string, byte[])>();
+        foreach (var f in e.GetMultipleFiles(100))
+        {
+            using var ms = new MemoryStream();
+            await f.OpenReadStream(20 * 1024 * 1024).CopyToAsync(ms);
+            files.Add((f.Name, ms.ToArray()));
+        }
+        await Process(files);
+    }
+
+    private Task LoadSamples() =>
+        Process(Directory.GetFiles(SamplesFolder).OrderBy(f => f).Select(f => (Path.GetFileName(f), File.ReadAllBytes(f))).ToList());
+
+    private async Task Process(List<(string Name, byte[] Bytes)> files)
+    {
+        busy = true; error = null; queued = files.Count; done = 0;
+        StateHasChanged();
+        var gate = new SemaphoreSlim(4);
+        await Task.WhenAll(files.Select(async file =>
+        {
+            await gate.WaitAsync();
+            try
+            {
+                await using var db = await DbFactory.CreateDbContextAsync();
+                await new InvoicePipeline(db, Extractor, PipelineOptions).ProcessAsync(file.Name, file.Bytes);
+            }
+            catch (Exception ex) { error = ex.Message; }
+            finally
+            {
+                gate.Release();
+                Interlocked.Increment(ref done);
+                await InvokeAsync(async () => { await Reload(); StateHasChanged(); });
+            }
+        }));
+        busy = false;
+        await Reload();
+    }
+
+    private static string StatusText(InvoiceDocument d) => d.Status switch
+    {
+        DocumentStatus.Approved => d.AutoApproved ? "Posted automatically" : "Posted after review",
+        DocumentStatus.NeedsReview => "Needs review",
+        DocumentStatus.Rejected => "Rejected",
+        _ => "Failed",
+    };
+
+    private static string Why(InvoiceDocument d)
+    {
+        if (d.Error is not null) return d.Error;
+        if (d.Status != DocumentStatus.NeedsReview || d.AssessmentJson is null) return "";
+        var a = System.Text.Json.JsonSerializer.Deserialize<ReviewAssessment>(d.AssessmentJson);
+        if (a is null) return "";
+        var parts = a.Issues.Select(i => i.Message).Concat(a.LowConfidenceFields.Select(f => $"Model unsure of {System.Text.RegularExpressions.Regex.Replace(f, "(?<!^)([A-Z])", " $1").ToLowerInvariant()}")).ToList();
+        return parts.Count == 0 ? "Model left a note" : string.Join(" · ", parts.Take(2)) + (parts.Count > 2 ? $" (+{parts.Count - 2})" : "");
+    }
+}

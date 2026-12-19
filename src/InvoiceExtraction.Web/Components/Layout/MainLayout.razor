@@ -1,0 +1,18 @@
+@inherits LayoutComponentBase
+
+<header class="top">
+    <a class="brand" href="">Invoice extraction <span>demo</span></a>
+    <nav>
+        <NavLink href="" Match="NavLinkMatch.All">Inbox</NavLink>
+        <NavLink href="posted">Posted to ledger</NavLink>
+    </nav>
+</header>
+<main class="page">
+    @Body
+</main>
+
+<div id="blazor-error-ui" data-nosnippet>
+    An unhandled error has occurred.
+    <a href="." class="reload">Reload</a>
+    <span class="dismiss">×</span>
+</div>

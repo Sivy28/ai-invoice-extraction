@@ -1,0 +1,74 @@
+{
+  "SupplierName": "Raynor Facilities LLP",
+  "SupplierVatNumber": "GB148385411",
+  "InvoiceNumber": "INV-11463",
+  "InvoiceDate": "2026-02-24",
+  "DueDate": null,
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Toner cartridge, black",
+      "Quantity": 2,
+      "UnitPrice": 104.14,
+      "VatRate": 20,
+      "NetAmount": 208.28
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 101.25,
+      "VatRate": 5,
+      "NetAmount": 303.75
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 2,
+      "UnitPrice": 95.48,
+      "VatRate": 20,
+      "NetAmount": 190.96
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 1,
+      "UnitPrice": 11.50,
+      "VatRate": 0,
+      "NetAmount": 11.50
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 7,
+      "UnitPrice": 10.90,
+      "VatRate": 0,
+      "NetAmount": 76.30
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 22,
+      "UnitPrice": 15.26,
+      "VatRate": 20,
+      "NetAmount": 335.72
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 4,
+      "UnitPrice": 86.58,
+      "VatRate": 20,
+      "NetAmount": 346.32
+    }
+  ],
+  "NetTotal": 1472.83,
+  "VatTotal": 231.45,
+  "GrossTotal": 1704.28,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

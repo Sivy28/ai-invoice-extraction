@@ -1,0 +1,212 @@
+[
+  {
+    "file": "invoice-01-classic.pdf",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-02-modern.pdf",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 7
+  },
+  {
+    "file": "invoice-03-minimal.pdf",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-04-letterhead.pdf",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 2
+  },
+  {
+    "file": "invoice-05-compact.pdf",
+    "layout": "compact",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 3
+  },
+  {
+    "file": "invoice-06-classic-scan.jpg",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 2
+  },
+  {
+    "file": "invoice-07-modern-scan.jpg",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 1
+  },
+  {
+    "file": "invoice-08-minimal.pdf",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 7
+  },
+  {
+    "file": "invoice-09-letterhead.pdf",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 8
+  },
+  {
+    "file": "invoice-10-compact-multipage.pdf",
+    "layout": "compact",
+    "multiPage": true,
+    "scanned": false,
+    "lines": 42
+  },
+  {
+    "file": "invoice-11-classic.pdf",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 3
+  },
+  {
+    "file": "invoice-12-modern-scan.jpg",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 4
+  },
+  {
+    "file": "invoice-13-minimal.pdf",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 2
+  },
+  {
+    "file": "invoice-14-letterhead-scan.jpg",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 5
+  },
+  {
+    "file": "invoice-15-compact.pdf",
+    "layout": "compact",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 2
+  },
+  {
+    "file": "invoice-16-classic.pdf",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 1
+  },
+  {
+    "file": "invoice-17-modern.pdf",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 8
+  },
+  {
+    "file": "invoice-18-minimal-scan.jpg",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 7
+  },
+  {
+    "file": "invoice-19-letterhead.pdf",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 3
+  },
+  {
+    "file": "invoice-20-compact-multipage.pdf",
+    "layout": "compact",
+    "multiPage": true,
+    "scanned": false,
+    "lines": 49
+  },
+  {
+    "file": "invoice-21-classic-scan.jpg",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 3
+  },
+  {
+    "file": "invoice-22-modern.pdf",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-23-minimal.pdf",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 5
+  },
+  {
+    "file": "invoice-24-letterhead-scan.jpg",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 4
+  },
+  {
+    "file": "invoice-25-compact.pdf",
+    "layout": "compact",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-26-classic.pdf",
+    "layout": "classic",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-27-modern.pdf",
+    "layout": "modern",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 6
+  },
+  {
+    "file": "invoice-28-minimal-scan.jpg",
+    "layout": "minimal",
+    "multiPage": false,
+    "scanned": true,
+    "lines": 8
+  },
+  {
+    "file": "invoice-29-letterhead.pdf",
+    "layout": "letterhead",
+    "multiPage": false,
+    "scanned": false,
+    "lines": 4
+  },
+  {
+    "file": "invoice-30-compact-multipage.pdf",
+    "layout": "compact",
+    "multiPage": true,
+    "scanned": false,
+    "lines": 47
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "SupplierName": "Toy Facilities LLP",
+  "SupplierVatNumber": "GB666751520",
+  "InvoiceNumber": "RYG5395",
+  "InvoiceDate": "2026-06-28",
+  "DueDate": "2026-08-12",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 9,
+      "UnitPrice": 21.03,
+      "VatRate": 20,
+      "NetAmount": 189.27
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 8,
+      "UnitPrice": 46.33,
+      "VatRate": 20,
+      "NetAmount": 370.64
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 14,
+      "UnitPrice": 7.10,
+      "VatRate": 20,
+      "NetAmount": 99.40
+    }
+  ],
+  "NetTotal": 659.31,
+  "VatTotal": 131.86,
+  "GrossTotal": 791.17,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

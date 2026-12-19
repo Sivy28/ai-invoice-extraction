@@ -1,0 +1,39 @@
+{
+  "SupplierName": "Mann Trading Ltd",
+  "SupplierVatNumber": "GB710316442",
+  "InvoiceNumber": "NPR1558",
+  "InvoiceDate": "2026-08-22",
+  "DueDate": "2026-09-21",
+  "PurchaseOrderNumber": "PO898311",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 12,
+      "UnitPrice": 27.08,
+      "VatRate": 20,
+      "NetAmount": 324.96
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 22,
+      "UnitPrice": 36.25,
+      "VatRate": 20,
+      "NetAmount": 797.50
+    }
+  ],
+  "NetTotal": 1122.46,
+  "VatTotal": 224.49,
+  "GrossTotal": 1346.95,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

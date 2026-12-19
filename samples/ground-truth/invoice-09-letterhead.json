@@ -1,0 +1,81 @@
+{
+  "SupplierName": "Douglas Office LLP",
+  "SupplierVatNumber": null,
+  "InvoiceNumber": "INV-37724",
+  "InvoiceDate": "2026-08-16",
+  "DueDate": "2026-09-30",
+  "PurchaseOrderNumber": "PO782595",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 1722,
+      "UnitPrice": 0.2728,
+      "VatRate": 5,
+      "NetAmount": 469.76
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 14,
+      "UnitPrice": 21.32,
+      "VatRate": 20,
+      "NetAmount": 298.48
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 1,
+      "UnitPrice": 114.88,
+      "VatRate": 5,
+      "NetAmount": 114.88
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 1,
+      "UnitPrice": 151.03,
+      "VatRate": 0,
+      "NetAmount": 151.03
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 2,
+      "UnitPrice": 88.56,
+      "VatRate": 5,
+      "NetAmount": 177.12
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 2,
+      "UnitPrice": 71.28,
+      "VatRate": 20,
+      "NetAmount": 142.56
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 19,
+      "UnitPrice": 24.61,
+      "VatRate": 20,
+      "NetAmount": 467.59
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 1,
+      "UnitPrice": 87.49,
+      "VatRate": 20,
+      "NetAmount": 87.49
+    }
+  ],
+  "NetTotal": 1908.91,
+  "VatTotal": 237.31,
+  "GrossTotal": 2146.22,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

@@ -1,0 +1,53 @@
+{
+  "SupplierName": "Kub Supplies Ltd",
+  "SupplierVatNumber": "GB609140953",
+  "InvoiceNumber": "NYC7752",
+  "InvoiceDate": "2026-04-08",
+  "DueDate": "2026-04-22",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 8,
+      "UnitPrice": 9.03,
+      "VatRate": 20,
+      "NetAmount": 72.24
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 19,
+      "UnitPrice": 82.62,
+      "VatRate": 20,
+      "NetAmount": 1569.78
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 10,
+      "UnitPrice": 4.55,
+      "VatRate": 20,
+      "NetAmount": 45.50
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 142.03,
+      "VatRate": 5,
+      "NetAmount": 426.09
+    }
+  ],
+  "NetTotal": 2113.61,
+  "VatTotal": 358.80,
+  "GrossTotal": 2472.41,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

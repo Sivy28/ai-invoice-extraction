@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Glover Print LLP",
+  "SupplierVatNumber": "GB716526513",
+  "InvoiceNumber": "SI/26/4570",
+  "InvoiceDate": "2026-09-12",
+  "DueDate": "2026-10-27",
+  "PurchaseOrderNumber": "PO512441",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 18,
+      "UnitPrice": 8.25,
+      "VatRate": 20,
+      "NetAmount": 148.50
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 96.40,
+      "VatRate": 5,
+      "NetAmount": 289.20
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 2,
+      "UnitPrice": 25.56,
+      "VatRate": 20,
+      "NetAmount": 51.12
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 2,
+      "UnitPrice": 79.34,
+      "VatRate": 20,
+      "NetAmount": 158.68
+    },
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 3198,
+      "UnitPrice": 0.2274,
+      "VatRate": 5,
+      "NetAmount": 727.23
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 13,
+      "UnitPrice": 5.35,
+      "VatRate": 20,
+      "NetAmount": 69.55
+    }
+  ],
+  "NetTotal": 1444.28,
+  "VatTotal": 136.39,
+  "GrossTotal": 1580.67,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

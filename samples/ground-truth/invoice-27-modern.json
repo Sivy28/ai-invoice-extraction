@@ -1,0 +1,67 @@
+{
+  "SupplierName": "Bailey Office LLP",
+  "SupplierVatNumber": null,
+  "InvoiceNumber": "955168",
+  "InvoiceDate": "2026-04-13",
+  "DueDate": "2026-04-27",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Domestic fuel (kWh)",
+      "Quantity": 3977,
+      "UnitPrice": 0.2023,
+      "VatRate": 5,
+      "NetAmount": 804.55
+    },
+    {
+      "Description": "Timber, 47x100mm, 4.8m length",
+      "Quantity": 12,
+      "UnitPrice": 14.00,
+      "VatRate": 20,
+      "NetAmount": 168.00
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 1,
+      "UnitPrice": 20.23,
+      "VatRate": 20,
+      "NetAmount": 20.23
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 13,
+      "UnitPrice": 21.08,
+      "VatRate": 0,
+      "NetAmount": 274.04
+    },
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 11,
+      "UnitPrice": 44.88,
+      "VatRate": 20,
+      "NetAmount": 493.68
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 10,
+      "UnitPrice": 23.38,
+      "VatRate": 20,
+      "NetAmount": 233.80
+    }
+  ],
+  "NetTotal": 1994.30,
+  "VatTotal": 223.37,
+  "GrossTotal": 2217.67,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

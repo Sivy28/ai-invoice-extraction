@@ -1,0 +1,44 @@
+@page "/posted"
+@inject IDbContextFactory<InvoiceDbContext> DbFactory
+
+<PageTitle>Posted · Invoice extraction</PageTitle>
+
+<h1>Posted to the ledger</h1>
+<p class="lede">These rows are what an accounts payable table receives: one header per invoice and one row per line. In a client project this step writes to their SQL database, or creates draft bills in Xero or QuickBooks.</p>
+
+<table class="grid">
+    <thead><tr><th>Supplier</th><th>Invoice</th><th>Date</th><th>Due</th><th>PO</th><th class="num">Lines</th><th class="num">Net</th><th class="num">VAT</th><th class="num">Gross</th><th>How</th></tr></thead>
+    <tbody>
+        @foreach (var p in posted)
+        {
+            <tr>
+                <td>@p.SupplierName</td>
+                <td><a href="review/@p.DocumentId">@p.InvoiceNumber</a></td>
+                <td>@p.InvoiceDate.ToString("dd/MM/yyyy")</td>
+                <td>@p.DueDate?.ToString("dd/MM/yyyy")</td>
+                <td>@p.PurchaseOrderNumber</td>
+                <td class="num">@p.Lines.Count</td>
+                <td class="num">@p.NetTotal.ToString("N2")</td>
+                <td class="num">@p.VatTotal.ToString("N2")</td>
+                <td class="num">@p.GrossTotal.ToString("N2")</td>
+                <td>@(p.Document!.AutoApproved ? "Automatic" : "Reviewed")</td>
+            </tr>
+        }
+        @if (posted.Count == 0) { <tr><td colspan="10">Nothing posted yet.</td></tr> }
+    </tbody>
+    @if (posted.Count > 0)
+    {
+        <tfoot><tr><td colspan="6">@posted.Count invoices</td><td class="num">@posted.Sum(p => p.NetTotal).ToString("N2")</td><td class="num">@posted.Sum(p => p.VatTotal).ToString("N2")</td><td class="num">@posted.Sum(p => p.GrossTotal).ToString("N2")</td><td></td></tr></tfoot>
+    }
+</table>
+
+@code {
+    private List<PostedInvoice> posted = [];
+
+    protected override async Task OnInitializedAsync()
+    {
+        await using var db = await DbFactory.CreateDbContextAsync();
+        posted = await db.PostedInvoices.AsNoTracking().Include(p => p.Lines).Include(p => p.Document)
+            .OrderByDescending(p => p.PostedAt).ToListAsync();
+    }
+}

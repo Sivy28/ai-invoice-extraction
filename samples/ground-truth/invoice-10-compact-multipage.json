@@ -1,0 +1,319 @@
+{
+  "SupplierName": "Herman Supplies Limited",
+  "SupplierVatNumber": "GB570536612",
+  "InvoiceNumber": "INV-82038",
+  "InvoiceDate": "2026-06-09",
+  "DueDate": "2026-07-24",
+  "PurchaseOrderNumber": "PO754689",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 3,
+      "UnitPrice": 187.89,
+      "VatRate": 0,
+      "NetAmount": 563.67
+    },
+    {
+      "Description": "Catering: working lunch per head",
+      "Quantity": 20,
+      "UnitPrice": 12.64,
+      "VatRate": 20,
+      "NetAmount": 252.80
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 3,
+      "UnitPrice": 213.28,
+      "VatRate": 20,
+      "NetAmount": 639.84
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 2,
+      "UnitPrice": 213.49,
+      "VatRate": 0,
+      "NetAmount": 426.98
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 6,
+      "UnitPrice": 20.21,
+      "VatRate": 20,
+      "NetAmount": 121.26
+    },
+    {
+      "Description": "Timber, 47x100mm, 4.8m length",
+      "Quantity": 19,
+      "UnitPrice": 6.79,
+      "VatRate": 20,
+      "NetAmount": 129.01
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 13,
+      "UnitPrice": 9.49,
+      "VatRate": 20,
+      "NetAmount": 123.37
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 15,
+      "UnitPrice": 13.97,
+      "VatRate": 20,
+      "NetAmount": 209.55
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 3,
+      "UnitPrice": 160.57,
+      "VatRate": 20,
+      "NetAmount": 481.71
+    },
+    {
+      "Description": "Toner cartridge, black",
+      "Quantity": 1,
+      "UnitPrice": 58.30,
+      "VatRate": 20,
+      "NetAmount": 58.30
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 3,
+      "UnitPrice": 125.11,
+      "VatRate": 0,
+      "NetAmount": 375.33
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 2,
+      "UnitPrice": 105.52,
+      "VatRate": 20,
+      "NetAmount": 211.04
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 3,
+      "UnitPrice": 126.94,
+      "VatRate": 0,
+      "NetAmount": 380.82
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 3,
+      "UnitPrice": 19.89,
+      "VatRate": 20,
+      "NetAmount": 59.67
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 6,
+      "UnitPrice": 19.30,
+      "VatRate": 20,
+      "NetAmount": 115.80
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 15,
+      "UnitPrice": 6.56,
+      "VatRate": 20,
+      "NetAmount": 98.40
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 24,
+      "UnitPrice": 28.39,
+      "VatRate": 0,
+      "NetAmount": 681.36
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 1,
+      "UnitPrice": 339.67,
+      "VatRate": 20,
+      "NetAmount": 339.67
+    },
+    {
+      "Description": "Steel fixings, M8 (box of 100)",
+      "Quantity": 16,
+      "UnitPrice": 20.20,
+      "VatRate": 20,
+      "NetAmount": 323.20
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 20,
+      "UnitPrice": 44.80,
+      "VatRate": 0,
+      "NetAmount": 896.00
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 2,
+      "UnitPrice": 106.49,
+      "VatRate": 20,
+      "NetAmount": 212.98
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 22,
+      "UnitPrice": 27.96,
+      "VatRate": 20,
+      "NetAmount": 615.12
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 10,
+      "UnitPrice": 19.50,
+      "VatRate": 20,
+      "NetAmount": 195.00
+    },
+    {
+      "Description": "Pallet delivery charge",
+      "Quantity": 21,
+      "UnitPrice": 64.95,
+      "VatRate": 20,
+      "NetAmount": 1363.95
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 3,
+      "UnitPrice": 138.35,
+      "VatRate": 5,
+      "NetAmount": 415.05
+    },
+    {
+      "Description": "Monthly cloud backup licence",
+      "Quantity": 11,
+      "UnitPrice": 51.72,
+      "VatRate": 20,
+      "NetAmount": 568.92
+    },
+    {
+      "Description": "A4 copier paper, 80gsm (box of 5 reams)",
+      "Quantity": 21,
+      "UnitPrice": 23.73,
+      "VatRate": 20,
+      "NetAmount": 498.33
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 23,
+      "UnitPrice": 7.33,
+      "VatRate": 20,
+      "NetAmount": 168.59
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 1,
+      "UnitPrice": 47.44,
+      "VatRate": 0,
+      "NetAmount": 47.44
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 3,
+      "UnitPrice": 242.72,
+      "VatRate": 20,
+      "NetAmount": 728.16
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 18,
+      "UnitPrice": 81.26,
+      "VatRate": 20,
+      "NetAmount": 1462.68
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 2,
+      "UnitPrice": 75.61,
+      "VatRate": 20,
+      "NetAmount": 151.22
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 3,
+      "UnitPrice": 64.08,
+      "VatRate": 20,
+      "NetAmount": 192.24
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 1,
+      "UnitPrice": 87.92,
+      "VatRate": 20,
+      "NetAmount": 87.92
+    },
+    {
+      "Description": "Van hire, per day",
+      "Quantity": 3,
+      "UnitPrice": 91.77,
+      "VatRate": 20,
+      "NetAmount": 275.31
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 10,
+      "UnitPrice": 84.54,
+      "VatRate": 20,
+      "NetAmount": 845.40
+    },
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 1,
+      "UnitPrice": 29.23,
+      "VatRate": 20,
+      "NetAmount": 29.23
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 3,
+      "UnitPrice": 327.89,
+      "VatRate": 20,
+      "NetAmount": 983.67
+    },
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 1,
+      "UnitPrice": 148.31,
+      "VatRate": 5,
+      "NetAmount": 148.31
+    },
+    {
+      "Description": "Cleaning services, weekly",
+      "Quantity": 3,
+      "UnitPrice": 311.21,
+      "VatRate": 20,
+      "NetAmount": 933.63
+    },
+    {
+      "Description": "Training course: manual handling",
+      "Quantity": 2,
+      "UnitPrice": 174.64,
+      "VatRate": 0,
+      "NetAmount": 349.28
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 3,
+      "UnitPrice": 118.58,
+      "VatRate": 20,
+      "NetAmount": 355.74
+    }
+  ],
+  "NetTotal": 17115.95,
+  "VatTotal": 2594.51,
+  "GrossTotal": 19710.46,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

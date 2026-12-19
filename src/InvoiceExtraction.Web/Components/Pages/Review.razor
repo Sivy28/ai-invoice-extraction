@@ -1,0 +1,171 @@
+@page "/review/{Id:int}"
+@using System.Text.Json
+@inject IDbContextFactory<InvoiceDbContext> DbFactory
+@inject IInvoiceExtractor Extractor
+@inject PipelineOptions PipelineOptions
+@inject NavigationManager Nav
+
+<PageTitle>Review · Invoice extraction</PageTitle>
+
+@if (doc is null)
+{
+    <p>Loading…</p>
+}
+else
+{
+    <p><a href="">← Inbox</a></p>
+    <h1>@doc.FileName</h1>
+    @if (readOnly)
+    {
+        <p class="lede">@(doc.AutoApproved ? "Posted automatically: it passed every check and the model was confident of every field." : "Posted after review.")</p>
+    }
+    else
+    {
+        <p class="lede">Check the highlighted fields against the document, correct anything wrong, then approve. Approving posts the invoice to the ledger.</p>
+    }
+
+    <div class="review">
+        <div class="preview">
+            @if (doc.FileName.EndsWith(".pdf", StringComparison.OrdinalIgnoreCase))
+            {
+                <iframe src="documents/@doc.Id/file" title="Invoice document"></iframe>
+            }
+            else
+            {
+                <img src="documents/@doc.Id/file" alt="Scanned invoice" />
+            }
+        </div>
+
+        <div class="fields">
+            @if (!readOnly && assessment is not null && (assessment.Issues.Count > 0 || assessment.LowConfidenceFields.Count > 0 || inv!.Notes.Count > 0))
+            {
+                <div class="issues">
+                    <b>Why this needs a person</b>
+                    <ul>
+                        @foreach (var i in assessment.Issues) { <li class="@i.Severity.ToString().ToLowerInvariant()">@i.Message</li> }
+                        @foreach (var f in assessment.LowConfidenceFields) { <li class="warning">The model was not confident about @Label(f).</li> }
+                        @foreach (var n in inv!.Notes) { <li class="note">Model note: @n</li> }
+                    </ul>
+                </div>
+            }
+
+            @if (inv is not null)
+            {
+                <fieldset disabled="@readOnly">
+                    <div class="form">
+                        @Field("Supplier", nameof(FieldConfidences.SupplierName), () => inv.SupplierName, v => inv.SupplierName = v)
+                        @Field("Supplier VAT number", nameof(FieldConfidences.SupplierVatNumber), () => inv.SupplierVatNumber, v => inv.SupplierVatNumber = v)
+                        @Field("Invoice number", nameof(FieldConfidences.InvoiceNumber), () => inv.InvoiceNumber, v => inv.InvoiceNumber = v)
+                        @Field("Invoice date (yyyy-mm-dd)", nameof(FieldConfidences.InvoiceDate), () => inv.InvoiceDate, v => inv.InvoiceDate = v)
+                        @Field("Due date (yyyy-mm-dd)", nameof(FieldConfidences.DueDate), () => inv.DueDate, v => inv.DueDate = v)
+                        @Field("Purchase order", nameof(FieldConfidences.PurchaseOrderNumber), () => inv.PurchaseOrderNumber, v => inv.PurchaseOrderNumber = v)
+                    </div>
+
+                    <h2 class="@Flag(nameof(FieldConfidences.Lines), "Lines")">Lines</h2>
+                    <div class="scroll">
+                        <table class="grid lines">
+                            <thead><tr><th>Description</th><th>Qty</th><th>Unit price</th><th>VAT %</th><th>Net</th><th></th></tr></thead>
+                            <tbody>
+                                @foreach (var (l, i) in inv.Lines.Select((l, i) => (l, i)))
+                                {
+                                    <tr class="@(assessment?.Issues.Any(x => x.Field == $"Lines[{i}]") == true ? "flag" : "")">
+                                        <td><input @bind="l.Description" /></td>
+                                        <td><input type="number" step="any" @bind="l.Quantity" /></td>
+                                        <td><input type="number" step="any" @bind="l.UnitPrice" /></td>
+                                        <td><input type="number" step="any" @bind="l.VatRate" /></td>
+                                        <td><input type="number" step="0.01" @bind="l.NetAmount" /></td>
+                                        <td>@if (!readOnly) { <button class="link" @onclick="() => inv.Lines.Remove(l)">Remove</button> }</td>
+                                    </tr>
+                                }
+                            </tbody>
+                        </table>
+                    </div>
+                    @if (!readOnly) { <button class="link" @onclick="() => inv.Lines.Add(new ExtractedLine())">Add line</button> }
+
+                    <div class="form totals @Flag(nameof(FieldConfidences.Totals), "Totals")">
+                        <label>Net total <input type="number" step="0.01" @bind="inv.NetTotal" /></label>
+                        <label>VAT <input type="number" step="0.01" @bind="inv.VatTotal" /></label>
+                        <label>Gross total <input type="number" step="0.01" @bind="inv.GrossTotal" /></label>
+                    </div>
+                </fieldset>
+
+                @if (approveErrors.Count > 0)
+                {
+                    <div class="issues"><b>Can't post yet</b><ul>@foreach (var e in approveErrors) { <li class="error">@e.Message</li> }</ul></div>
+                }
+
+                @if (!readOnly)
+                {
+                    <div class="actions">
+                        <button @onclick="Approve">Approve and post</button>
+                        <button class="secondary" @onclick="Recheck">Re-check my corrections</button>
+                        <button class="danger" @onclick="Reject">Reject</button>
+                    </div>
+                }
+                <p class="meta">Read by @doc.ModelUsed · @doc.InputTokens.ToString("N0") input and @doc.OutputTokens.ToString("N0") output tokens</p>
+            }
+        </div>
+    </div>
+}
+
+@code {
+    [Parameter] public int Id { get; set; }
+    private InvoiceDocument? doc;
+    private ExtractedInvoice? inv;
+    private ReviewAssessment? assessment;
+    private IReadOnlyList<ValidationIssue> approveErrors = [];
+    private bool readOnly;
+
+    protected override async Task OnParametersSetAsync()
+    {
+        await using var db = await DbFactory.CreateDbContextAsync();
+        doc = await db.Documents.AsNoTracking().SingleOrDefaultAsync(d => d.Id == Id);
+        if (doc?.ExtractedJson is null) return;
+        inv = JsonSerializer.Deserialize<ExtractedInvoice>(doc.ExtractedJson);
+        assessment = doc.AssessmentJson is null ? null : JsonSerializer.Deserialize<ReviewAssessment>(doc.AssessmentJson);
+        readOnly = doc.Status != DocumentStatus.NeedsReview;
+    }
+
+    private RenderFragment Field(string label, string key, Func<string?> get, Action<string?> set) => __builder =>
+    {
+        <label class="@Flag(key, key)">
+            @label
+            <input value="@get()" @onchange="e => set(string.IsNullOrWhiteSpace(e.Value?.ToString()) ? null : e.Value!.ToString())" />
+        </label>
+    };
+
+    private string Flag(string confidenceKey, string issueField) =>
+        assessment is null || readOnly ? "" :
+        assessment.Issues.Any(i => i.Field == issueField && i.Severity == Severity.Error) ? "flag" :
+        assessment.LowConfidenceFields.Contains(confidenceKey) || assessment.Issues.Any(i => i.Field == issueField) ? "unsure" : "";
+
+    private static string Label(string field) => field switch
+    {
+        "SupplierName" => "the supplier name", "SupplierVatNumber" => "the VAT number", "InvoiceNumber" => "the invoice number",
+        "InvoiceDate" => "the invoice date", "DueDate" => "the due date", "PurchaseOrderNumber" => "the purchase order number",
+        "Totals" => "the totals", "Lines" => "the line items", _ => field,
+    };
+
+    private void Recheck()
+    {
+        // The reviewer has vouched for every field, so only the deterministic checks remain.
+        foreach (var p in typeof(FieldConfidences).GetProperties()) p.SetValue(inv!.Confidence, 1.0);
+        inv!.Notes.Clear();
+        assessment = InvoiceValidator.Assess(inv, PipelineOptions.ConfidenceThreshold);
+        approveErrors = [];
+    }
+
+    private async Task Approve()
+    {
+        await using var db = await DbFactory.CreateDbContextAsync();
+        approveErrors = await new InvoicePipeline(db, Extractor, PipelineOptions).ApproveAsync(Id, inv!);
+        if (approveErrors.Count == 0) Nav.NavigateTo("");
+    }
+
+    private async Task Reject()
+    {
+        await using var db = await DbFactory.CreateDbContextAsync();
+        await new InvoicePipeline(db, Extractor, PipelineOptions).RejectAsync(Id);
+        Nav.NavigateTo("");
+    }
+}

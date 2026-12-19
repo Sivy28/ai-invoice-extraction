@@ -1,0 +1,32 @@
+{
+  "SupplierName": "Bartoletti Trading Limited",
+  "SupplierVatNumber": "GB883433127",
+  "InvoiceNumber": "SI/26/7976",
+  "InvoiceDate": "2026-11-18",
+  "DueDate": "2026-12-02",
+  "PurchaseOrderNumber": "PO866580",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 1,
+      "UnitPrice": 158.32,
+      "VatRate": 5,
+      "NetAmount": 158.32
+    }
+  ],
+  "NetTotal": 158.32,
+  "VatTotal": 7.92,
+  "GrossTotal": 166.24,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

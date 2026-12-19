@@ -1,0 +1,74 @@
+{
+  "SupplierName": "Crona Trading Limited",
+  "SupplierVatNumber": "GB215914935",
+  "InvoiceNumber": "CUL2856",
+  "InvoiceDate": "2026-02-06",
+  "DueDate": "2026-03-23",
+  "PurchaseOrderNumber": "PO339157",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Postage and packing",
+      "Quantity": 14,
+      "UnitPrice": 10.07,
+      "VatRate": 0,
+      "NetAmount": 140.98
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 15,
+      "UnitPrice": 12.26,
+      "VatRate": 20,
+      "NetAmount": 183.90
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 21,
+      "UnitPrice": 10.38,
+      "VatRate": 20,
+      "NetAmount": 217.98
+    },
+    {
+      "Description": "Books: technical reference",
+      "Quantity": 7,
+      "UnitPrice": 44.46,
+      "VatRate": 0,
+      "NetAmount": 311.22
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 14,
+      "UnitPrice": 9.89,
+      "VatRate": 0,
+      "NetAmount": 138.46
+    },
+    {
+      "Description": "Software subscription, per user per month",
+      "Quantity": 7,
+      "UnitPrice": 32.34,
+      "VatRate": 20,
+      "NetAmount": 226.38
+    },
+    {
+      "Description": "Waste collection, 1100L bin",
+      "Quantity": 14,
+      "UnitPrice": 31.65,
+      "VatRate": 20,
+      "NetAmount": 443.10
+    }
+  ],
+  "NetTotal": 1662.02,
+  "VatTotal": 214.27,
+  "GrossTotal": 1876.29,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

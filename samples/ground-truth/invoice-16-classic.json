@@ -1,0 +1,32 @@
+{
+  "SupplierName": "Mitchell Print LLP",
+  "SupplierVatNumber": "GB160293967",
+  "InvoiceNumber": "980155",
+  "InvoiceDate": "2026-09-25",
+  "DueDate": null,
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Children\u0027s car seat",
+      "Quantity": 1,
+      "UnitPrice": 136.99,
+      "VatRate": 5,
+      "NetAmount": 136.99
+    }
+  ],
+  "NetTotal": 136.99,
+  "VatTotal": 6.85,
+  "GrossTotal": 143.84,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

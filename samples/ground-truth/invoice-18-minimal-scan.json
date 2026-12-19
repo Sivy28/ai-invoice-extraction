@@ -1,0 +1,74 @@
+{
+  "SupplierName": "Price Facilities Ltd",
+  "SupplierVatNumber": null,
+  "InvoiceNumber": "NDB6286",
+  "InvoiceDate": "2026-06-26",
+  "DueDate": "2026-07-26",
+  "PurchaseOrderNumber": null,
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Catering: working lunch per head",
+      "Quantity": 10,
+      "UnitPrice": 8.75,
+      "VatRate": 20,
+      "NetAmount": 87.50
+    },
+    {
+      "Description": "Office chair, mesh back",
+      "Quantity": 1,
+      "UnitPrice": 232.07,
+      "VatRate": 20,
+      "NetAmount": 232.07
+    },
+    {
+      "Description": "Hi-vis vest, size L",
+      "Quantity": 1,
+      "UnitPrice": 8.28,
+      "VatRate": 20,
+      "NetAmount": 8.28
+    },
+    {
+      "Description": "Postage and packing",
+      "Quantity": 17,
+      "UnitPrice": 7.83,
+      "VatRate": 0,
+      "NetAmount": 133.11
+    },
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 1,
+      "UnitPrice": 178.95,
+      "VatRate": 20,
+      "NetAmount": 178.95
+    },
+    {
+      "Description": "Toner cartridge, black",
+      "Quantity": 1,
+      "UnitPrice": 73.52,
+      "VatRate": 20,
+      "NetAmount": 73.52
+    },
+    {
+      "Description": "Hourly IT support",
+      "Quantity": 6,
+      "UnitPrice": 65.21,
+      "VatRate": 20,
+      "NetAmount": 391.26
+    }
+  ],
+  "NetTotal": 1104.69,
+  "VatTotal": 194.32,
+  "GrossTotal": 1299.01,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}

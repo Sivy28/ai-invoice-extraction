@@ -1,0 +1,39 @@
+{
+  "SupplierName": "King Trading Ltd",
+  "SupplierVatNumber": "GB838139096",
+  "InvoiceNumber": "INV-14650",
+  "InvoiceDate": "2026-02-28",
+  "DueDate": "2026-03-14",
+  "PurchaseOrderNumber": "PO252040",
+  "Currency": "GBP",
+  "Lines": [
+    {
+      "Description": "Printed leaflets, A5 (1,000)",
+      "Quantity": 1,
+      "UnitPrice": 100.76,
+      "VatRate": 20,
+      "NetAmount": 100.76
+    },
+    {
+      "Description": "Timber, 47x100mm, 4.8m length",
+      "Quantity": 3,
+      "UnitPrice": 6.69,
+      "VatRate": 20,
+      "NetAmount": 20.07
+    }
+  ],
+  "NetTotal": 120.83,
+  "VatTotal": 24.17,
+  "GrossTotal": 145.00,
+  "Confidence": {
+    "SupplierName": 0,
+    "SupplierVatNumber": 0,
+    "InvoiceNumber": 0,
+    "InvoiceDate": 0,
+    "DueDate": 0,
+    "PurchaseOrderNumber": 0,
+    "Totals": 0,
+    "Lines": 0
+  },
+  "Notes": []
+}
