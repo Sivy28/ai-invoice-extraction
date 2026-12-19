@@ -114,7 +114,7 @@ foreach (var r in rows)
     if (r.Error is not null) { md.AppendLine($"| {r.File} | failed | | | {r.Error} |"); continue; }
     var wrong = string.Join(", ", r.Score!.Fields.Where(f => !f.Correct).Select(f => $"{f.Field} (got {f.Actual ?? "null"}, expected {f.Expected ?? "null"})"));
     var why = r.Assessment!.Decision == ReviewDecision.AutoApprove ? "" :
-        string.Join("; ", r.Assessment.Issues.Select(i => $"{i.Field}: {i.Message}").Concat(r.Assessment.LowConfidenceFields.Select(f => $"low confidence: {f}")).Concat(r.Result!.Invoice.Notes.Select(n => $"note: {n}")));
+        string.Join("; ", r.Assessment.Issues.Select(i => $"{i.Field}: {i.Message}").Concat(r.Assessment.LowConfidenceFields.Select(f => $"low confidence: {f}")).Concat(r.Result!.Invoice.ReviewReasons.Select(n => $"flagged: {n}")));
     md.AppendLine($"| {r.File} | {(r.Score.AllCorrect ? "correct" : "wrong")} | {(r.Assessment.Decision == ReviewDecision.AutoApprove ? "auto" : "review")} | {wrong.Replace("|", "/")} | {why.Replace("|", "/")} |");
 }
 

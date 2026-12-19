@@ -80,10 +80,17 @@ public class ValidatorTests
     }
 
     [Fact]
-    public void Model_notes_send_invoice_to_review()
+    public void Model_review_reasons_send_invoice_to_review()
     {
-        var inv = Good(); inv.Notes.Add("Total partly obscured by a stamp.");
+        var inv = Good(); inv.ReviewReasons.Add("Total partly obscured by a stamp.");
         Assert.Equal(ReviewDecision.NeedsReview, InvoiceValidator.Assess(inv, 0.9).Decision);
+    }
+
+    [Fact]
+    public void Informational_notes_alone_do_not_block_auto_approval()
+    {
+        var inv = Good(); inv.Notes.Add("Training course line is zero-rated.");
+        Assert.Equal(ReviewDecision.AutoApprove, InvoiceValidator.Assess(inv, 0.9).Decision);
     }
 
     [Fact]

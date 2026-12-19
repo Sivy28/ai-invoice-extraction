@@ -37,14 +37,15 @@ else
         </div>
 
         <div class="fields">
-            @if (!readOnly && assessment is not null && (assessment.Issues.Count > 0 || assessment.LowConfidenceFields.Count > 0 || inv!.Notes.Count > 0))
+            @if (!readOnly && assessment is not null && (assessment.Issues.Count > 0 || assessment.LowConfidenceFields.Count > 0 || inv!.ReviewReasons.Count > 0 || inv.Notes.Count > 0))
             {
                 <div class="issues">
                     <b>Why this needs a person</b>
                     <ul>
                         @foreach (var i in assessment.Issues) { <li class="@i.Severity.ToString().ToLowerInvariant()">@i.Message</li> }
                         @foreach (var f in assessment.LowConfidenceFields) { <li class="warning">The model was not confident about @Label(f).</li> }
-                        @foreach (var n in inv!.Notes) { <li class="note">Model note: @n</li> }
+                        @foreach (var n in inv!.ReviewReasons) { <li class="warning">Flagged by the model: @n</li> }
+                        @foreach (var n in inv.Notes) { <li class="note">Model remark: @n</li> }
                     </ul>
                 </div>
             }
@@ -150,7 +151,7 @@ else
     {
         // The reviewer has vouched for every field, so only the deterministic checks remain.
         foreach (var p in typeof(FieldConfidences).GetProperties()) p.SetValue(inv!.Confidence, 1.0);
-        inv!.Notes.Clear();
+        inv!.ReviewReasons.Clear();
         assessment = InvoiceValidator.Assess(inv, PipelineOptions.ConfidenceThreshold);
         approveErrors = [];
     }

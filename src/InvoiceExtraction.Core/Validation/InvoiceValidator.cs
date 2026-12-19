@@ -107,7 +107,7 @@ public static partial class InvoiceValidator
             (nameof(c.Lines), c.Lines, true),
         }.Where(x => x.Present && x.Value < confidenceThreshold).Select(x => x.Field).ToList();
 
-        var needsReview = issues.Any(i => i.Severity == Severity.Error) || low.Count > 0 || inv.Notes.Count > 0;
+        var needsReview = issues.Any(i => i.Severity == Severity.Error) || low.Count > 0 || inv.ReviewReasons.Count > 0;
         return new(needsReview ? ReviewDecision.NeedsReview : ReviewDecision.AutoApprove, issues, low);
     }
 

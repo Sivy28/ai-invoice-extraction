@@ -117,6 +117,6 @@
         var a = System.Text.Json.JsonSerializer.Deserialize<ReviewAssessment>(d.AssessmentJson);
         if (a is null) return "";
         var parts = a.Issues.Select(i => i.Message).Concat(a.LowConfidenceFields.Select(f => $"Model unsure of {System.Text.RegularExpressions.Regex.Replace(f, "(?<!^)([A-Z])", " $1").ToLowerInvariant()}")).ToList();
-        return parts.Count == 0 ? "Model left a note" : string.Join(" · ", parts.Take(2)) + (parts.Count > 2 ? $" (+{parts.Count - 2})" : "");
+        return parts.Count == 0 ? "Flagged by the model" : string.Join(" · ", parts.Take(2)) + (parts.Count > 2 ? $" (+{parts.Count - 2})" : "");
     }
 }

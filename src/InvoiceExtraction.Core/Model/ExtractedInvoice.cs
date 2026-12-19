@@ -45,7 +45,10 @@ public class ExtractedInvoice
     [Description("Your confidence (0 to 1) that each header field above was read correctly from the document.")]
     public FieldConfidences Confidence { get; set; } = new();
 
-    [Description("Short notes about anything unclear: illegible text, handwritten corrections, values you had to infer. Empty if none.")]
+    [Description("Problems a person must check before this invoice is posted. Empty when the document was read without doubt.")]
+    public List<string> ReviewReasons { get; set; } = [];
+
+    [Description("Optional remarks for the reviewer that do not need action.")]
     public List<string> Notes { get; set; } = [];
 }
 

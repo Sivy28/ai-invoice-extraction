@@ -51,7 +51,14 @@ public class ClaudeInvoiceExtractor(AnthropicClient client, ExtractionOptions? o
         - Include every line item from every page. Do not include subtotal, VAT or total rows as line items.
         - Confidence is how sure you are that you read each field correctly from the document: 0.95 or above for
           clear printed text, lower for blurred, handwritten, ambiguous or partly hidden values.
-        - Use notes for anything a reviewer should look at.
+        - reviewReasons: only problems that mean the extracted data might be wrong or the invoice should not be
+          paid without a person checking it. For example: text you could not read with certainty, a handwritten
+          or crossed-out amount, printed totals that do not reconcile with the lines, a value you had to infer,
+          conflicting values, a missing page, or a document that is not an invoice (a credit note, statement or
+          quote). Leave it empty when every value was read clearly, even if the invoice has unusual but valid
+          content such as 0% VAT lines or repeated descriptions.
+        - notes: optional, brief remarks that need no action. Do not confirm that totals reconcile; that is
+          checked separately.
         """;
 
     public async Task<ExtractionResult> ExtractAsync(byte[] document, string fileName, CancellationToken ct = default)
