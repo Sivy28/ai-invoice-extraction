@@ -42,7 +42,7 @@ else
                 <div class="issues">
                     <b>Why this needs a person</b>
                     <ul>
-                        @foreach (var i in assessment.Issues) { <li class="@i.Severity.ToString().ToLowerInvariant()">@i.Message</li> }
+                        @foreach (var i in assessment.Issues) { <li class="@(i.Severity == Severity.Error ? "error" : "warning")">@i.Message</li> }
                         @foreach (var f in assessment.LowConfidenceFields) { <li class="warning">The model was not confident about @Label(f).</li> }
                         @foreach (var n in inv!.ReviewReasons) { <li class="warning">Flagged by the model: @n</li> }
                         @foreach (var n in inv.Notes) { <li class="note">Model remark: @n</li> }

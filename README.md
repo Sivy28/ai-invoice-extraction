@@ -4,6 +4,8 @@ Reads supplier invoices (PDFs and scanned images), extracts the header and every
 
 It is built the way the job is built for a real finance team: nothing questionable reaches the ledger without someone looking at it, the same invoice can't be posted twice, and every decision is recorded.
 
+![Review screen: a scanned invoice beside its extracted fields, with the reasons it needs a person](docs/screenshots/review-screen.png)
+
 ## Results
 
 All 30 sample invoices, Claude Opus 5.5 at high effort, confidence threshold 0.9 ([full results](results/results.md)):
