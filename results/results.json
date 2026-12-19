@@ -81,7 +81,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3643,
-    "OutputTokens": 1080
+    "OutputTokens": 1080,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-02-modern.pdf",
@@ -171,7 +172,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3621,
-    "OutputTokens": 944
+    "OutputTokens": 944,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-03-minimal.pdf",
@@ -255,7 +257,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3631,
-    "OutputTokens": 902
+    "OutputTokens": 902,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-04-letterhead.pdf",
@@ -309,7 +312,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3536,
-    "OutputTokens": 496
+    "OutputTokens": 496,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-05-compact.pdf",
@@ -372,7 +376,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3555,
-    "OutputTokens": 703
+    "OutputTokens": 703,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-06-classic-scan.jpg",
@@ -426,7 +431,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 477
+    "OutputTokens": 477,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-07-modern-scan.jpg",
@@ -474,7 +480,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 454
+    "OutputTokens": 454,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-08-minimal.pdf",
@@ -565,7 +572,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3647,
-    "OutputTokens": 1134
+    "OutputTokens": 1134,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-09-letterhead.pdf",
@@ -573,7 +581,13 @@
     "correct": true,
     "decision": "NeedsReview",
     "wrongFields": [],
-    "issues": [],
+    "issues": [
+      {
+        "Field": "SupplierVatNumber",
+        "Message": "VAT is charged but no supplier VAT number is shown, so the VAT may not be reclaimable.",
+        "Severity": 1
+      }
+    ],
     "lowConfidence": [],
     "extracted": {
       "SupplierName": "Douglas Office LLP",
@@ -664,7 +678,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3668,
-    "OutputTokens": 1274
+    "OutputTokens": 1274,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-10-compact-multipage.pdf",
@@ -1000,7 +1015,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 6261,
-    "OutputTokens": 3482
+    "OutputTokens": 3482,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-11-classic.pdf",
@@ -1063,7 +1079,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3570,
-    "OutputTokens": 671
+    "OutputTokens": 671,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-12-modern-scan.jpg",
@@ -1133,7 +1150,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 962
+    "OutputTokens": 962,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-13-minimal.pdf",
@@ -1189,7 +1207,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3561,
-    "OutputTokens": 541
+    "OutputTokens": 541,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-14-letterhead-scan.jpg",
@@ -1265,7 +1284,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 731
+    "OutputTokens": 731,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-15-compact.pdf",
@@ -1320,7 +1340,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3554,
-    "OutputTokens": 545
+    "OutputTokens": 545,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-16-classic.pdf",
@@ -1369,7 +1390,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3494,
-    "OutputTokens": 453
+    "OutputTokens": 453,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-17-modern.pdf",
@@ -1466,7 +1488,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3652,
-    "OutputTokens": 1040
+    "OutputTokens": 1040,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-18-minimal-scan.jpg",
@@ -1474,7 +1497,13 @@
     "correct": true,
     "decision": "NeedsReview",
     "wrongFields": [],
-    "issues": [],
+    "issues": [
+      {
+        "Field": "SupplierVatNumber",
+        "Message": "VAT is charged but no supplier VAT number is shown, so the VAT may not be reclaimable.",
+        "Severity": 1
+      }
+    ],
     "lowConfidence": [],
     "extracted": {
       "SupplierName": "Price Facilities Ltd",
@@ -1558,7 +1587,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 1064
+    "OutputTokens": 1064,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-19-letterhead.pdf",
@@ -1620,7 +1650,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3556,
-    "OutputTokens": 624
+    "OutputTokens": 624,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-20-compact-multipage.pdf",
@@ -2005,7 +2036,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 6418,
-    "OutputTokens": 4365
+    "OutputTokens": 4365,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-21-classic-scan.jpg",
@@ -2066,7 +2098,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 556
+    "OutputTokens": 556,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-22-modern.pdf",
@@ -2150,7 +2183,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3592,
-    "OutputTokens": 872
+    "OutputTokens": 872,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-23-minimal.pdf",
@@ -2226,7 +2260,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3622,
-    "OutputTokens": 1101
+    "OutputTokens": 1101,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-24-letterhead-scan.jpg",
@@ -2296,7 +2331,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 705
+    "OutputTokens": 705,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-25-compact.pdf",
@@ -2380,7 +2416,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3635,
-    "OutputTokens": 1013
+    "OutputTokens": 1013,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-26-classic.pdf",
@@ -2463,15 +2500,22 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3636,
-    "OutputTokens": 886
+    "OutputTokens": 886,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-27-modern.pdf",
     "Error": null,
     "correct": true,
-    "decision": "AutoApprove",
+    "decision": "NeedsReview",
     "wrongFields": [],
-    "issues": [],
+    "issues": [
+      {
+        "Field": "SupplierVatNumber",
+        "Message": "VAT is charged but no supplier VAT number is shown, so the VAT may not be reclaimable.",
+        "Severity": 1
+      }
+    ],
     "lowConfidence": [],
     "extracted": {
       "SupplierName": "Bailey Office LLP",
@@ -2547,7 +2591,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3600,
-    "OutputTokens": 1135
+    "OutputTokens": 1135,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-28-minimal-scan.jpg",
@@ -2644,7 +2689,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3151,
-    "OutputTokens": 1077
+    "OutputTokens": 1077,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-29-letterhead.pdf",
@@ -2713,7 +2759,8 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 3575,
-    "OutputTokens": 648
+    "OutputTokens": 648,
+    "durationSeconds": 0
   },
   {
     "File": "invoice-30-compact-multipage.pdf",
@@ -3083,6 +3130,7 @@
     },
     "model": "claude-opus-5-5",
     "InputTokens": 6423,
-    "OutputTokens": 3806
+    "OutputTokens": 3806,
+    "durationSeconds": 0
   }
 ]

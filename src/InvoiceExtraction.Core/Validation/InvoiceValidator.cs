@@ -4,7 +4,8 @@ using InvoiceExtraction.Core.Model;
 
 namespace InvoiceExtraction.Core.Validation;
 
-public enum Severity { Warning, Error }
+/// <summary>Warning: shown to the reviewer. Review: always sends the invoice to a person, who may still approve it. Error: blocks posting until corrected.</summary>
+public enum Severity { Warning, Review, Error }
 
 public record ValidationIssue(string Field, string Message, Severity Severity);
 
@@ -35,6 +36,10 @@ public static partial class InvoiceValidator
         Require(inv.SupplierName, nameof(inv.SupplierName));
         Require(inv.InvoiceNumber, nameof(inv.InvoiceNumber));
         Require(inv.InvoiceDate, nameof(inv.InvoiceDate));
+
+        if (inv.VatTotal > 0 && string.IsNullOrWhiteSpace(inv.SupplierVatNumber))
+            issues.Add(new(nameof(inv.SupplierVatNumber),
+                "VAT is charged but no supplier VAT number is shown, so the VAT may not be reclaimable.", Severity.Review));
 
         if (!string.IsNullOrWhiteSpace(inv.InvoiceDate) && !IsIsoDate(inv.InvoiceDate))
             issues.Add(new(nameof(inv.InvoiceDate), $"'{inv.InvoiceDate}' is not a valid yyyy-MM-dd date.", Severity.Error));
@@ -107,7 +112,7 @@ public static partial class InvoiceValidator
             (nameof(c.Lines), c.Lines, true),
         }.Where(x => x.Present && x.Value < confidenceThreshold).Select(x => x.Field).ToList();
 
-        var needsReview = issues.Any(i => i.Severity == Severity.Error) || low.Count > 0 || inv.ReviewReasons.Count > 0;
+        var needsReview = issues.Any(i => i.Severity is Severity.Error or Severity.Review) || low.Count > 0 || inv.ReviewReasons.Count > 0;
         return new(needsReview ? ReviewDecision.NeedsReview : ReviewDecision.AutoApprove, issues, low);
     }
 

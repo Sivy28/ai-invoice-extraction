@@ -4,6 +4,7 @@
 //   dotnet run --project tools/Evaluate -- --limit 3          # quick check on 3 invoices
 //   dotnet run --project tools/Evaluate -- --schema           # print the JSON schema sent to Claude (no API call)
 //   dotnet run --project tools/Evaluate -- --max-cost 2       # stop starting new calls once $2 has been spent (default $5)
+//   dotnet run --project tools/Evaluate -- --rescore          # re-check and re-score the last run's extractions (no API call)
 //
 // Each run calls the Claude API once per invoice and is billed to your Anthropic account.
 
@@ -39,7 +40,25 @@ if (options.Model != "claude-opus-5-5") Console.WriteLine("Note: the cost figure
 var files = Directory.GetFiles(Path.Combine(samples, "invoices")).OrderBy(f => f).Take(limit).ToList();
 if (files.Count == 0) { Console.Error.WriteLine($"No invoices in {samples}/invoices. Run tools/SampleGenerator first."); return 1; }
 
-var extractor = new ClaudeInvoiceExtractor(new AnthropicClient(), options);
+var rescore = args.Contains("--rescore");
+Dictionary<string, ExtractionResult> previous = [];
+if (rescore)
+{
+    // Reuse the extractions saved by the last run, so changes to the checks can be measured for free.
+    using var doc = JsonDocument.Parse(File.ReadAllText(Path.Combine(outDir, "results.json")));
+    foreach (var e in doc.RootElement.EnumerateArray())
+    {
+        if (e.GetProperty("extracted").ValueKind == JsonValueKind.Null) continue;
+        var invoice = e.GetProperty("extracted").Deserialize<ExtractedInvoice>()!;
+        var seconds = e.TryGetProperty("durationSeconds", out var d) && d.ValueKind == JsonValueKind.Number ? d.GetDouble() : 0;
+        previous[e.GetProperty("File").GetString()!] = new(invoice, e.GetProperty("model").GetString()!,
+            e.GetProperty("InputTokens").GetInt64(), e.GetProperty("OutputTokens").GetInt64(), TimeSpan.FromSeconds(seconds));
+    }
+    files = files.Where(f => previous.ContainsKey(Path.GetFileName(f))).ToList();
+    Console.WriteLine($"Re-scoring {files.Count} saved extractions; no API calls.");
+}
+
+var extractor = rescore ? null : new ClaudeInvoiceExtractor(new AnthropicClient(), options);
 var rows = new List<Row>();
 var gate = new SemaphoreSlim(4);
 var total = Stopwatch.StartNew();
@@ -55,7 +74,7 @@ await Task.WhenAll(files.Select(async file =>
         var truth = JsonSerializer.Deserialize<ExtractedInvoice>(File.ReadAllText(Path.Combine(samples, "ground-truth", Path.ChangeExtension(name, ".json"))))!;
         try
         {
-            var r = await extractor.ExtractAsync(File.ReadAllBytes(file), name);
+            var r = rescore ? previous[name] : await extractor!.ExtractAsync(File.ReadAllBytes(file), name);
             lock (rows) spent += CostOf(r.InputTokens, r.OutputTokens);
             var score = Scorer.Score(name, truth, r.Invoice);
             var assessment = InvoiceValidator.Assess(r.Invoice, threshold);
@@ -86,7 +105,7 @@ string Pct(int a, int b) => b == 0 ? "n/a" : $"{100.0 * a / b:0.0}%";
 var md = new StringBuilder();
 md.AppendLine($"# Evaluation results");
 md.AppendLine();
-md.AppendLine($"Run {DateTime.Now:yyyy-MM-dd HH:mm} · model `{options.Model}` · effort `{options.Effort}` · confidence threshold {threshold} · {rows.Count} invoices");
+md.AppendLine($"{(rescore ? "Re-scored" : "Run")} {DateTime.Now:yyyy-MM-dd HH:mm} · model `{options.Model}` · effort `{options.Effort}` · confidence threshold {threshold} · {rows.Count} invoices");
 md.AppendLine();
 md.AppendLine("| Measure | Result |");
 md.AppendLine("|---|---|");
@@ -96,8 +115,9 @@ md.AppendLine($"| Auto-approved but wrong (the number that must stay at zero) | 
 md.AppendLine($"| Wrong extractions caught by the review queue | {reviewWrong} of {reviewWrong + autoWrong} |");
 md.AppendLine($"| Failed calls | {rows.Count(r => r.Error is not null)} |");
 if (skipped > 0) md.AppendLine($"| Skipped: budget of ${maxCost} reached | {skipped} |");
-md.AppendLine($"| Average time per invoice | {(ok.Count == 0 ? 0 : ok.Average(r => r.Result!.Duration.TotalSeconds)):0.0} s |");
-md.AppendLine($"| API cost for the run | ${cost:0.00} (≈ ${(ok.Count == 0 ? 0 : cost / ok.Count):0.000} per invoice) |");
+var avgSeconds = ok.Count == 0 ? 0 : ok.Average(r => r.Result!.Duration.TotalSeconds);
+md.AppendLine($"| Average time per invoice | {(avgSeconds > 0 ? $"{avgSeconds:0.0} s" : "not recorded")} |");
+md.AppendLine($"| API cost{(rescore ? " of the original run" : " for the run")} | ${cost:0.00} (≈ ${(ok.Count == 0 ? 0 : cost / ok.Count):0.000} per invoice) |");
 md.AppendLine();
 md.AppendLine("## Field accuracy");
 md.AppendLine();
@@ -124,7 +144,7 @@ File.WriteAllText(Path.Combine(outDir, "results.json"), JsonSerializer.Serialize
 {
     r.File, r.Error, correct = r.Score?.AllCorrect, decision = r.Assessment?.Decision.ToString(),
     wrongFields = r.Score?.Fields.Where(f => !f.Correct), issues = r.Assessment?.Issues, lowConfidence = r.Assessment?.LowConfidenceFields,
-    extracted = r.Result?.Invoice, model = r.Result?.ModelUsed, r.Result?.InputTokens, r.Result?.OutputTokens,
+    extracted = r.Result?.Invoice, model = r.Result?.ModelUsed, r.Result?.InputTokens, r.Result?.OutputTokens, durationSeconds = r.Result?.Duration.TotalSeconds,
 }), new JsonSerializerOptions { WriteIndented = true }));
 
 Console.WriteLine();

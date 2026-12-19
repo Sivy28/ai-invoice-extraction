@@ -11,9 +11,9 @@ All 30 sample invoices, Claude Opus 5.5 at high effort, confidence threshold 0.9
 | Measure | Result |
 |---|---|
 | Invoices extracted fully correctly (every header field and every line) | **30 of 30** |
-| Posted automatically | 28 of 30 |
+| Posted automatically | 27 of 30 |
 | Posted automatically but wrong (the number that must stay at zero) | **0** |
-| Sent to review | 2, both invoices that charge VAT without showing the supplier's VAT number |
+| Sent to review | 3, the invoices that charge VAT without showing the supplier's VAT number |
 | Average time per invoice | 8.5 s |
 | API cost | $1.13 for all 30 (about 3p per invoice) |
 
@@ -42,7 +42,7 @@ flowchart LR
 - quantity × unit price = line total, on every line
 - VAT recalculated from the lines per rate band matches the VAT shown
 - dates are real dates; the due date isn't before the invoice date
-- the VAT number has a valid UK format
+- the VAT number has a valid UK format, and is present whenever VAT is charged
 - supplier, invoice number, date and totals are present
 - the same supplier invoice number has not already been posted
 
@@ -59,6 +59,7 @@ dotnet run --project tools/SampleGenerator -- samples 30 2027
 # 2. Measure accuracy against the ground truth (one API call per invoice)
 dotnet run --project tools/Evaluate                 # all 30, writes results/results.md
 dotnet run --project tools/Evaluate -- --limit 3    # quick check
+dotnet run --project tools/Evaluate -- --rescore    # re-check the last run after changing the rules (free)
 
 # 3. Run the review app, then open http://localhost:5184
 dotnet run --project src/InvoiceExtraction.Web

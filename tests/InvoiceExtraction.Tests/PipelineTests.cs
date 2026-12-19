@@ -35,10 +35,10 @@ public sealed class PipelineTests : IDisposable
 
     private static ExtractedInvoice Clean(string number = "INV-1") => new()
     {
-        SupplierName = "Example Supplies Ltd", InvoiceNumber = number, InvoiceDate = "2026-04-03", Currency = "GBP",
+        SupplierName = "Example Supplies Ltd", SupplierVatNumber = "GB123456789", InvoiceNumber = number, InvoiceDate = "2026-04-03", Currency = "GBP",
         Lines = [new() { Description = "Paper", Quantity = 2, UnitPrice = 10m, VatRate = 20, NetAmount = 20m }],
         NetTotal = 20m, VatTotal = 4m, GrossTotal = 24m,
-        Confidence = new() { SupplierName = 1, InvoiceNumber = 1, InvoiceDate = 1, Totals = 1, Lines = 1 },
+        Confidence = new() { SupplierName = 1, SupplierVatNumber = 1, InvoiceNumber = 1, InvoiceDate = 1, Totals = 1, Lines = 1 },
     };
 
     [Fact]

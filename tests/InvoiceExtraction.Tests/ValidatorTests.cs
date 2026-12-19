@@ -87,6 +87,15 @@ public class ValidatorTests
     }
 
     [Fact]
+    public void Vat_charged_without_a_vat_number_goes_to_review_but_can_be_approved()
+    {
+        var inv = Good(); inv.SupplierVatNumber = null;
+        var a = InvoiceValidator.Assess(inv, 0.9);
+        Assert.Equal(ReviewDecision.NeedsReview, a.Decision);
+        Assert.DoesNotContain(a.Issues, i => i.Severity == Severity.Error);
+    }
+
+    [Fact]
     public void Informational_notes_alone_do_not_block_auto_approval()
     {
         var inv = Good(); inv.Notes.Add("Training course line is zero-rated.");
